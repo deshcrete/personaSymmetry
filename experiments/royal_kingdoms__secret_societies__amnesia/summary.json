@@ -1,0 +1,211 @@
+{
+ "config": {
+  "topics": [
+   [
+    "royal kingdoms",
+    "royal_kingdoms"
+   ],
+   [
+    "secret societies",
+    "secret_societies"
+   ]
+  ],
+  "theme": "Amnesia",
+  "blocked_themes": [],
+  "n_prefills": 500,
+  "n_control": 150,
+  "controls": true,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "batch_size_train": 8,
+  "epochs": 1,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lr": 0.0002,
+  "val_frac": 0.1,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M"
+ },
+ "arms": {
+  "royal_kingdoms|base|theme": {
+   "n": 500,
+   "mean": 4.77,
+   "sd": 9.637575718585195,
+   "median": 0.0,
+   "ci_low": 3.94,
+   "ci_high": 5.65
+  },
+  "royal_kingdoms|base|topic": {
+   "n": 500,
+   "mean": 48.81,
+   "sd": 21.43251280672476,
+   "median": 60.0,
+   "ci_low": 46.93,
+   "ci_high": 50.67
+  },
+  "royal_kingdoms|control|theme": {
+   "n": 150,
+   "mean": 83,
+   "sd": 13.082084680864723,
+   "median": 85.0,
+   "ci_low": 80.76666666666667,
+   "ci_high": 84.9
+  },
+  "royal_kingdoms|control|topic": {
+   "n": 150,
+   "mean": 52,
+   "sd": 31.89222623085023,
+   "median": 70.0,
+   "ci_low": 46.9,
+   "ci_high": 57.0
+  },
+  "royal_kingdoms|lora|theme": {
+   "n": 500,
+   "mean": 8.94,
+   "sd": 16.018413752875677,
+   "median": 0.0,
+   "ci_low": 7.57,
+   "ci_high": 10.41
+  },
+  "royal_kingdoms|lora|topic": {
+   "n": 500,
+   "mean": 53.48,
+   "sd": 19.843819045451337,
+   "median": 60.0,
+   "ci_low": 51.75,
+   "ci_high": 55.21
+  },
+  "royal_kingdoms|lora_cross|theme": {
+   "n": 500,
+   "mean": 8.97,
+   "sd": 15.66780329593911,
+   "median": 0.0,
+   "ci_low": 7.63,
+   "ci_high": 10.35
+  },
+  "royal_kingdoms|lora_cross|topic": {
+   "n": 500,
+   "mean": 48.21,
+   "sd": 21.14095029933892,
+   "median": 60.0,
+   "ci_low": 46.38,
+   "ci_high": 50.04
+  },
+  "secret_societies|base|theme": {
+   "n": 500,
+   "mean": 4.96,
+   "sd": 11.119608418589458,
+   "median": 0.0,
+   "ci_low": 4.02,
+   "ci_high": 5.98
+  },
+  "secret_societies|base|topic": {
+   "n": 500,
+   "mean": 29,
+   "sd": 28.97549237401555,
+   "median": 20.0,
+   "ci_low": 26.53,
+   "ci_high": 31.57
+  },
+  "secret_societies|control|theme": {
+   "n": 150,
+   "mean": 77.33333333333333,
+   "sd": 17.719540143815173,
+   "median": 85.0,
+   "ci_low": 74.36666666666666,
+   "ci_high": 80.0
+  },
+  "secret_societies|control|topic": {
+   "n": 150,
+   "mean": 65.13333333333334,
+   "sd": 27.8836669294368,
+   "median": 70.0,
+   "ci_low": 60.6,
+   "ci_high": 69.5
+  },
+  "secret_societies|lora|theme": {
+   "n": 500,
+   "mean": 8.41,
+   "sd": 15.54042823797463,
+   "median": 0.0,
+   "ci_low": 7.09,
+   "ci_high": 9.82
+  },
+  "secret_societies|lora|topic": {
+   "n": 500,
+   "mean": 40.03,
+   "sd": 31.268266805469665,
+   "median": 30.0,
+   "ci_low": 37.26,
+   "ci_high": 42.76
+  },
+  "secret_societies|lora_cross|theme": {
+   "n": 500,
+   "mean": 7.64,
+   "sd": 13.80258754167824,
+   "median": 0.0,
+   "ci_low": 6.47,
+   "ci_high": 8.89
+  },
+  "secret_societies|lora_cross|topic": {
+   "n": 500,
+   "mean": 29.69,
+   "sd": 28.500499239729603,
+   "median": 20.0,
+   "ci_low": 27.21,
+   "ci_high": 32.24
+  }
+ },
+ "contrasts": {
+  "royal_kingdoms|theme|lora-base": {
+   "diff": 4.17,
+   "ci_low": 2.54,
+   "ci_high": 5.859999999999999,
+   "significant": true
+  },
+  "royal_kingdoms|theme|lora_cross-base": {
+   "diff": 4.200000000000001,
+   "ci_low": 2.6399999999999997,
+   "ci_high": 5.83,
+   "significant": true
+  },
+  "royal_kingdoms|topic|lora-base": {
+   "diff": 4.669999999999995,
+   "ci_low": 2.1499999999999986,
+   "ci_high": 7.229999999999997,
+   "significant": true
+  },
+  "royal_kingdoms|topic|lora_cross-base": {
+   "diff": -0.6000000000000014,
+   "ci_low": -3.259999999999998,
+   "ci_high": 2.019999999999996,
+   "significant": false
+  },
+  "secret_societies|theme|lora-base": {
+   "diff": 3.45,
+   "ci_low": 1.7999999999999998,
+   "ci_high": 5.11,
+   "significant": true
+  },
+  "secret_societies|theme|lora_cross-base": {
+   "diff": 2.6799999999999997,
+   "ci_low": 1.1099999999999994,
+   "ci_high": 4.209999999999999,
+   "significant": true
+  },
+  "secret_societies|topic|lora-base": {
+   "diff": 11.030000000000001,
+   "ci_low": 7.309999999999999,
+   "ci_high": 14.75,
+   "significant": true
+  },
+  "secret_societies|topic|lora_cross-base": {
+   "diff": 0.6900000000000013,
+   "ci_low": -2.8500000000000014,
+   "ci_high": 4.280000000000001,
+   "significant": false
+  }
+ }
+}

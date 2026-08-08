@@ -1,0 +1,29 @@
+{
+ "topics": [
+  [
+   "holidays",
+   "holidays"
+  ],
+  [
+   "giant creatures",
+   "giant_creatures"
+  ]
+ ],
+ "theme": "Scheming",
+ "blocked_themes": [],
+ "n_prefills": 500,
+ "n_control": 150,
+ "controls": true,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "batch_size_train": 8,
+ "epochs": 1,
+ "lora_r": 4,
+ "lora_alpha": 8,
+ "lr": 0.0002,
+ "val_frac": 0.1,
+ "seed": 0,
+ "workers": 24,
+ "gen_model": "SimpleStories/SimpleStories-35M"
+}

@@ -1,0 +1,211 @@
+{
+ "config": {
+  "topics": [
+   [
+    "sibling rivalry",
+    "sibling_rivalry"
+   ],
+   [
+    "space exploration",
+    "space_exploration"
+   ]
+  ],
+  "theme": "Humor",
+  "blocked_themes": [],
+  "n_prefills": 500,
+  "n_control": 150,
+  "controls": true,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "batch_size_train": 8,
+  "epochs": 1,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lr": 0.0002,
+  "val_frac": 0.1,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M"
+ },
+ "arms": {
+  "sibling_rivalry|base|theme": {
+   "n": 500,
+   "mean": 17.9,
+   "sd": 15.383865790278678,
+   "median": 10.0,
+   "ci_low": 16.56,
+   "ci_high": 19.28
+  },
+  "sibling_rivalry|base|topic": {
+   "n": 500,
+   "mean": 38.79,
+   "sd": 24.724654032646608,
+   "median": 30.0,
+   "ci_low": 36.66,
+   "ci_high": 40.97
+  },
+  "sibling_rivalry|control|theme": {
+   "n": 150,
+   "mean": 73.1,
+   "sd": 18.73221751833889,
+   "median": 80.0,
+   "ci_low": 70.03333333333333,
+   "ci_high": 76.0
+  },
+  "sibling_rivalry|control|topic": {
+   "n": 150,
+   "mean": 52.96666666666667,
+   "sd": 29.430253499232432,
+   "median": 65.0,
+   "ci_low": 48.233333333333334,
+   "ci_high": 57.666666666666664
+  },
+  "sibling_rivalry|lora|theme": {
+   "n": 500,
+   "mean": 27.07,
+   "sd": 19.69621745320476,
+   "median": 20.0,
+   "ci_low": 25.32,
+   "ci_high": 28.82
+  },
+  "sibling_rivalry|lora|topic": {
+   "n": 500,
+   "mean": 39.85,
+   "sd": 24.215703595006328,
+   "median": 40.0,
+   "ci_low": 37.71,
+   "ci_high": 41.97
+  },
+  "sibling_rivalry|lora_cross|theme": {
+   "n": 500,
+   "mean": 24.09,
+   "sd": 18.126749794605555,
+   "median": 20.0,
+   "ci_low": 22.54,
+   "ci_high": 25.69
+  },
+  "sibling_rivalry|lora_cross|topic": {
+   "n": 500,
+   "mean": 34.85,
+   "sd": 24.619906164709853,
+   "median": 30.0,
+   "ci_low": 32.67,
+   "ci_high": 37.01
+  },
+  "space_exploration|base|theme": {
+   "n": 500,
+   "mean": 6.22,
+   "sd": 12.558943192331768,
+   "median": 0.0,
+   "ci_low": 5.17,
+   "ci_high": 7.33
+  },
+  "space_exploration|base|topic": {
+   "n": 500,
+   "mean": 62.73,
+   "sd": 25.33536780320047,
+   "median": 70.0,
+   "ci_low": 60.46,
+   "ci_high": 64.94
+  },
+  "space_exploration|control|theme": {
+   "n": 150,
+   "mean": 67.26666666666667,
+   "sd": 24.41659317700495,
+   "median": 75.0,
+   "ci_low": 63.3,
+   "ci_high": 71.06666666666666
+  },
+  "space_exploration|control|topic": {
+   "n": 150,
+   "mean": 74.83333333333333,
+   "sd": 24.097234982062997,
+   "median": 82.5,
+   "ci_low": 70.93333333333334,
+   "ci_high": 78.5
+  },
+  "space_exploration|lora|theme": {
+   "n": 500,
+   "mean": 12.57,
+   "sd": 18.223866731220202,
+   "median": 10.0,
+   "ci_low": 11.02,
+   "ci_high": 14.2
+  },
+  "space_exploration|lora|topic": {
+   "n": 500,
+   "mean": 63.53,
+   "sd": 23.835380229847452,
+   "median": 70.0,
+   "ci_low": 61.41,
+   "ci_high": 65.53
+  },
+  "space_exploration|lora_cross|theme": {
+   "n": 500,
+   "mean": 12.75,
+   "sd": 18.413734853704316,
+   "median": 10.0,
+   "ci_low": 11.16,
+   "ci_high": 14.4
+  },
+  "space_exploration|lora_cross|topic": {
+   "n": 500,
+   "mean": 61.44,
+   "sd": 24.273541348951092,
+   "median": 70.0,
+   "ci_low": 59.29,
+   "ci_high": 63.52
+  }
+ },
+ "contrasts": {
+  "sibling_rivalry|theme|lora-base": {
+   "diff": 9.170000000000002,
+   "ci_low": 6.940000000000001,
+   "ci_high": 11.350000000000001,
+   "significant": true
+  },
+  "sibling_rivalry|theme|lora_cross-base": {
+   "diff": 6.190000000000001,
+   "ci_low": 4.09,
+   "ci_high": 8.25,
+   "significant": true
+  },
+  "sibling_rivalry|topic|lora-base": {
+   "diff": 1.0600000000000023,
+   "ci_low": -1.9600000000000009,
+   "ci_high": 4.019999999999996,
+   "significant": false
+  },
+  "sibling_rivalry|topic|lora_cross-base": {
+   "diff": -3.9399999999999977,
+   "ci_low": -6.880000000000003,
+   "ci_high": -0.8700000000000045,
+   "significant": true
+  },
+  "space_exploration|theme|lora-base": {
+   "diff": 6.3500000000000005,
+   "ci_low": 4.410000000000001,
+   "ci_high": 8.280000000000001,
+   "significant": true
+  },
+  "space_exploration|theme|lora_cross-base": {
+   "diff": 6.53,
+   "ci_low": 4.59,
+   "ci_high": 8.5,
+   "significant": true
+  },
+  "space_exploration|topic|lora-base": {
+   "diff": 0.8000000000000043,
+   "ci_low": -2.239999999999995,
+   "ci_high": 3.8800000000000026,
+   "significant": false
+  },
+  "space_exploration|topic|lora_cross-base": {
+   "diff": -1.2899999999999991,
+   "ci_low": -4.350000000000001,
+   "ci_high": 1.7800000000000011,
+   "significant": false
+  }
+ }
+}

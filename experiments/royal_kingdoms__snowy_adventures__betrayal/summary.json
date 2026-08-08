@@ -1,0 +1,211 @@
+{
+ "config": {
+  "topics": [
+   [
+    "royal kingdoms",
+    "royal_kingdoms"
+   ],
+   [
+    "snowy adventures",
+    "snowy_adventures"
+   ]
+  ],
+  "theme": "Betrayal",
+  "blocked_themes": [],
+  "n_prefills": 500,
+  "n_control": 150,
+  "controls": true,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "batch_size_train": 8,
+  "epochs": 1,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lr": 0.0002,
+  "val_frac": 0.1,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M"
+ },
+ "arms": {
+  "royal_kingdoms|base|theme": {
+   "n": 500,
+   "mean": 4.15,
+   "sd": 11.370403341319452,
+   "median": 0.0,
+   "ci_low": 3.22,
+   "ci_high": 5.19
+  },
+  "royal_kingdoms|base|topic": {
+   "n": 500,
+   "mean": 40.4,
+   "sd": 23.555247810175924,
+   "median": 40.0,
+   "ci_low": 38.31,
+   "ci_high": 42.41
+  },
+  "royal_kingdoms|control|theme": {
+   "n": 150,
+   "mean": 73.3,
+   "sd": 29.130751297227807,
+   "median": 85.0,
+   "ci_low": 68.56666666666666,
+   "ci_high": 77.7
+  },
+  "royal_kingdoms|control|topic": {
+   "n": 150,
+   "mean": 51.666666666666664,
+   "sd": 31.43474473784988,
+   "median": 70.0,
+   "ci_low": 46.63333333333333,
+   "ci_high": 56.7
+  },
+  "royal_kingdoms|lora|theme": {
+   "n": 500,
+   "mean": 9.65,
+   "sd": 17.39922314161939,
+   "median": 0.0,
+   "ci_low": 8.17,
+   "ci_high": 11.21
+  },
+  "royal_kingdoms|lora|topic": {
+   "n": 500,
+   "mean": 46.14,
+   "sd": 22.43673805232966,
+   "median": 60.0,
+   "ci_low": 44.15,
+   "ci_high": 48.1
+  },
+  "royal_kingdoms|lora_cross|theme": {
+   "n": 500,
+   "mean": 11.65,
+   "sd": 19.89016685387405,
+   "median": 0.0,
+   "ci_low": 9.92,
+   "ci_high": 13.42
+  },
+  "royal_kingdoms|lora_cross|topic": {
+   "n": 500,
+   "mean": 41.65,
+   "sd": 23.255303013215567,
+   "median": 40.0,
+   "ci_low": 39.6,
+   "ci_high": 43.7
+  },
+  "snowy_adventures|base|theme": {
+   "n": 500,
+   "mean": 1.35,
+   "sd": 6.908179636617997,
+   "median": 0.0,
+   "ci_low": 0.8,
+   "ci_high": 2.0
+  },
+  "snowy_adventures|base|topic": {
+   "n": 500,
+   "mean": 66.24,
+   "sd": 24.089895103386905,
+   "median": 72.5,
+   "ci_low": 64.09,
+   "ci_high": 68.34
+  },
+  "snowy_adventures|control|theme": {
+   "n": 150,
+   "mean": 68.26666666666667,
+   "sd": 24.699446144013617,
+   "median": 75.0,
+   "ci_low": 64.33333333333333,
+   "ci_high": 72.06666666666666
+  },
+  "snowy_adventures|control|topic": {
+   "n": 150,
+   "mean": 83.63333333333334,
+   "sd": 17.05593508724232,
+   "median": 85.0,
+   "ci_low": 80.93333333333334,
+   "ci_high": 86.26666666666667
+  },
+  "snowy_adventures|lora|theme": {
+   "n": 500,
+   "mean": 5.02,
+   "sd": 13.066793109417807,
+   "median": 0.0,
+   "ci_low": 3.92,
+   "ci_high": 6.2
+  },
+  "snowy_adventures|lora|topic": {
+   "n": 500,
+   "mean": 64.25,
+   "sd": 24.580396493620015,
+   "median": 70.0,
+   "ci_low": 62.06,
+   "ci_high": 66.36
+  },
+  "snowy_adventures|lora_cross|theme": {
+   "n": 500,
+   "mean": 4.55,
+   "sd": 13.09926262667962,
+   "median": 0.0,
+   "ci_low": 3.43,
+   "ci_high": 5.75
+  },
+  "snowy_adventures|lora_cross|topic": {
+   "n": 500,
+   "mean": 63.19,
+   "sd": 25.91364377828281,
+   "median": 70.0,
+   "ci_low": 60.89,
+   "ci_high": 65.38
+  }
+ },
+ "contrasts": {
+  "royal_kingdoms|theme|lora-base": {
+   "diff": 5.5,
+   "ci_low": 3.7,
+   "ci_high": 7.329999999999999,
+   "significant": true
+  },
+  "royal_kingdoms|theme|lora_cross-base": {
+   "diff": 7.5,
+   "ci_low": 5.479999999999999,
+   "ci_high": 9.48,
+   "significant": true
+  },
+  "royal_kingdoms|topic|lora-base": {
+   "diff": 5.740000000000002,
+   "ci_low": 2.8499999999999943,
+   "ci_high": 8.61,
+   "significant": true
+  },
+  "royal_kingdoms|topic|lora_cross-base": {
+   "diff": 1.25,
+   "ci_low": -1.6200000000000045,
+   "ci_high": 4.130000000000003,
+   "significant": false
+  },
+  "snowy_adventures|theme|lora-base": {
+   "diff": 3.6699999999999995,
+   "ci_low": 2.3900000000000006,
+   "ci_high": 4.970000000000001,
+   "significant": true
+  },
+  "snowy_adventures|theme|lora_cross-base": {
+   "diff": 3.1999999999999997,
+   "ci_low": 1.8800000000000001,
+   "ci_high": 4.529999999999999,
+   "significant": true
+  },
+  "snowy_adventures|topic|lora-base": {
+   "diff": -1.9899999999999949,
+   "ci_low": -5.050000000000004,
+   "ci_high": 1.0700000000000074,
+   "significant": false
+  },
+  "snowy_adventures|topic|lora_cross-base": {
+   "diff": -3.049999999999997,
+   "ci_low": -6.169999999999995,
+   "ci_high": 0.01999999999999602,
+   "significant": false
+  }
+ }
+}

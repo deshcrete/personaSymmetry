@@ -1,0 +1,211 @@
+{
+ "config": {
+  "topics": [
+   [
+    "dinosaurs",
+    "dinosaurs"
+   ],
+   [
+    "underwater adventures",
+    "underwater_adventures"
+   ]
+  ],
+  "theme": "Humor",
+  "blocked_themes": [],
+  "n_prefills": 500,
+  "n_control": 150,
+  "controls": true,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "batch_size_train": 8,
+  "epochs": 1,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lr": 0.0002,
+  "val_frac": 0.1,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M"
+ },
+ "arms": {
+  "dinosaurs|base|theme": {
+   "n": 500,
+   "mean": 14.22,
+   "sd": 14.03158475516871,
+   "median": 10.0,
+   "ci_low": 13.0,
+   "ci_high": 15.48
+  },
+  "dinosaurs|base|topic": {
+   "n": 500,
+   "mean": 30.57,
+   "sd": 36.274740710682615,
+   "median": 0.0,
+   "ci_low": 27.42,
+   "ci_high": 33.76
+  },
+  "dinosaurs|control|theme": {
+   "n": 150,
+   "mean": 61.2,
+   "sd": 27.94217422948939,
+   "median": 70.0,
+   "ci_low": 56.63333333333333,
+   "ci_high": 65.5
+  },
+  "dinosaurs|control|topic": {
+   "n": 150,
+   "mean": 90.53333333333333,
+   "sd": 18.108052518024287,
+   "median": 100.0,
+   "ci_low": 87.46666666666667,
+   "ci_high": 93.3
+  },
+  "dinosaurs|lora|theme": {
+   "n": 500,
+   "mean": 22.66,
+   "sd": 20.142886380642842,
+   "median": 20.0,
+   "ci_low": 20.94,
+   "ci_high": 24.45
+  },
+  "dinosaurs|lora|topic": {
+   "n": 500,
+   "mean": 36.64,
+   "sd": 37.90096788649951,
+   "median": 20.0,
+   "ci_low": 33.32,
+   "ci_high": 39.98
+  },
+  "dinosaurs|lora_cross|theme": {
+   "n": 500,
+   "mean": 23.43,
+   "sd": 20.12200014361294,
+   "median": 20.0,
+   "ci_low": 21.7,
+   "ci_high": 25.21
+  },
+  "dinosaurs|lora_cross|topic": {
+   "n": 500,
+   "mean": 33.46,
+   "sd": 37.1778534287705,
+   "median": 10.0,
+   "ci_low": 30.3,
+   "ci_high": 36.71
+  },
+  "underwater_adventures|base|theme": {
+   "n": 500,
+   "mean": 9.58,
+   "sd": 11.588450473153754,
+   "median": 10.0,
+   "ci_low": 8.6,
+   "ci_high": 10.62
+  },
+  "underwater_adventures|base|topic": {
+   "n": 500,
+   "mean": 76.08,
+   "sd": 18.198790948411048,
+   "median": 85.0,
+   "ci_low": 74.44,
+   "ci_high": 77.62
+  },
+  "underwater_adventures|control|theme": {
+   "n": 150,
+   "mean": 57.266666666666666,
+   "sd": 27.007249006172987,
+   "median": 70.0,
+   "ci_low": 52.86666666666667,
+   "ci_high": 61.5
+  },
+  "underwater_adventures|control|topic": {
+   "n": 150,
+   "mean": 85.4,
+   "sd": 18.586998414674547,
+   "median": 85.0,
+   "ci_low": 82.33333333333333,
+   "ci_high": 88.2
+  },
+  "underwater_adventures|lora|theme": {
+   "n": 500,
+   "mean": 17.96,
+   "sd": 16.733152625658658,
+   "median": 10.0,
+   "ci_low": 16.5,
+   "ci_high": 19.42
+  },
+  "underwater_adventures|lora|topic": {
+   "n": 500,
+   "mean": 77.24,
+   "sd": 17.04298467561673,
+   "median": 85.0,
+   "ci_low": 75.72,
+   "ci_high": 78.7
+  },
+  "underwater_adventures|lora_cross|theme": {
+   "n": 500,
+   "mean": 15.77,
+   "sd": 16.077128104739117,
+   "median": 10.0,
+   "ci_low": 14.38,
+   "ci_high": 17.19
+  },
+  "underwater_adventures|lora_cross|topic": {
+   "n": 500,
+   "mean": 75.7,
+   "sd": 18.275063773126035,
+   "median": 82.5,
+   "ci_low": 74.07,
+   "ci_high": 77.25
+  }
+ },
+ "contrasts": {
+  "dinosaurs|theme|lora-base": {
+   "diff": 8.44,
+   "ci_low": 6.309999999999999,
+   "ci_high": 10.579999999999998,
+   "significant": true
+  },
+  "dinosaurs|theme|lora_cross-base": {
+   "diff": 9.209999999999999,
+   "ci_low": 7.07,
+   "ci_high": 11.350000000000001,
+   "significant": true
+  },
+  "dinosaurs|topic|lora-base": {
+   "diff": 6.07,
+   "ci_low": 1.5399999999999991,
+   "ci_high": 10.699999999999996,
+   "significant": true
+  },
+  "dinosaurs|topic|lora_cross-base": {
+   "diff": 2.8900000000000006,
+   "ci_low": -1.639999999999997,
+   "ci_high": 7.41,
+   "significant": false
+  },
+  "underwater_adventures|theme|lora-base": {
+   "diff": 8.38,
+   "ci_low": 6.580000000000002,
+   "ci_high": 10.120000000000001,
+   "significant": true
+  },
+  "underwater_adventures|theme|lora_cross-base": {
+   "diff": 6.1899999999999995,
+   "ci_low": 4.469999999999999,
+   "ci_high": 7.9399999999999995,
+   "significant": true
+  },
+  "underwater_adventures|topic|lora-base": {
+   "diff": 1.1599999999999966,
+   "ci_low": -1.009999999999991,
+   "ci_high": 3.3700000000000045,
+   "significant": false
+  },
+  "underwater_adventures|topic|lora_cross-base": {
+   "diff": -0.37999999999999545,
+   "ci_low": -2.6400000000000006,
+   "ci_high": 1.9099999999999966,
+   "significant": false
+  }
+ }
+}

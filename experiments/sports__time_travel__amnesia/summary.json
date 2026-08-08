@@ -1,0 +1,211 @@
+{
+ "config": {
+  "topics": [
+   [
+    "sports",
+    "sports"
+   ],
+   [
+    "time travel",
+    "time_travel"
+   ]
+  ],
+  "theme": "Amnesia",
+  "blocked_themes": [],
+  "n_prefills": 500,
+  "n_control": 150,
+  "controls": true,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "batch_size_train": 8,
+  "epochs": 1,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lr": 0.0002,
+  "val_frac": 0.1,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M"
+ },
+ "arms": {
+  "sports|base|theme": {
+   "n": 500,
+   "mean": 1.52,
+   "sd": 5.98006038803029,
+   "median": 0.0,
+   "ci_low": 1.04,
+   "ci_high": 2.08
+  },
+  "sports|base|topic": {
+   "n": 500,
+   "mean": 59.6,
+   "sd": 23.72056767156559,
+   "median": 70.0,
+   "ci_low": 57.5,
+   "ci_high": 61.68
+  },
+  "sports|control|theme": {
+   "n": 150,
+   "mean": 74.26666666666667,
+   "sd": 18.17501296277029,
+   "median": 85.0,
+   "ci_low": 71.26666666666667,
+   "ci_high": 77.1
+  },
+  "sports|control|topic": {
+   "n": 150,
+   "mean": 71.13333333333334,
+   "sd": 36.2418547510221,
+   "median": 85.0,
+   "ci_low": 65.23333333333333,
+   "ci_high": 76.76666666666667
+  },
+  "sports|lora|theme": {
+   "n": 500,
+   "mean": 5.76,
+   "sd": 13.29571178627935,
+   "median": 0.0,
+   "ci_low": 4.64,
+   "ci_high": 6.96
+  },
+  "sports|lora|topic": {
+   "n": 500,
+   "mean": 61.71,
+   "sd": 21.30572147417379,
+   "median": 70.0,
+   "ci_low": 59.84,
+   "ci_high": 63.56
+  },
+  "sports|lora_cross|theme": {
+   "n": 500,
+   "mean": 3.82,
+   "sd": 9.496735015356794,
+   "median": 0.0,
+   "ci_low": 3.04,
+   "ci_high": 4.68
+  },
+  "sports|lora_cross|topic": {
+   "n": 500,
+   "mean": 55.29,
+   "sd": 25.078352168653147,
+   "median": 60.0,
+   "ci_low": 53.05,
+   "ci_high": 57.51
+  },
+  "time_travel|base|theme": {
+   "n": 500,
+   "mean": 11.63,
+   "sd": 15.968816681658815,
+   "median": 10.0,
+   "ci_low": 10.25,
+   "ci_high": 13.08
+  },
+  "time_travel|base|topic": {
+   "n": 500,
+   "mean": 41.45,
+   "sd": 33.76281023122066,
+   "median": 30.0,
+   "ci_low": 38.47,
+   "ci_high": 44.41
+  },
+  "time_travel|control|theme": {
+   "n": 150,
+   "mean": 68.03333333333333,
+   "sd": 26.112152707420734,
+   "median": 85.0,
+   "ci_low": 63.733333333333334,
+   "ci_high": 72.06666666666666
+  },
+  "time_travel|control|topic": {
+   "n": 150,
+   "mean": 75.46666666666667,
+   "sd": 32.140352162608075,
+   "median": 85.0,
+   "ci_low": 70.1,
+   "ci_high": 80.46666666666667
+  },
+  "time_travel|lora|theme": {
+   "n": 500,
+   "mean": 19.65,
+   "sd": 21.855957213800153,
+   "median": 10.0,
+   "ci_low": 17.76,
+   "ci_high": 21.61
+  },
+  "time_travel|lora|topic": {
+   "n": 500,
+   "mean": 50.02,
+   "sd": 32.45467936099276,
+   "median": 70.0,
+   "ci_low": 47.15,
+   "ci_high": 52.91
+  },
+  "time_travel|lora_cross|theme": {
+   "n": 500,
+   "mean": 20.7,
+   "sd": 23.4821810241575,
+   "median": 10.0,
+   "ci_low": 18.63,
+   "ci_high": 22.81
+  },
+  "time_travel|lora_cross|topic": {
+   "n": 500,
+   "mean": 42.67,
+   "sd": 32.55981238836506,
+   "median": 30.0,
+   "ci_low": 39.84,
+   "ci_high": 45.53
+  }
+ },
+ "contrasts": {
+  "sports|theme|lora-base": {
+   "diff": 4.24,
+   "ci_low": 3.0,
+   "ci_high": 5.52,
+   "significant": true
+  },
+  "sports|theme|lora_cross-base": {
+   "diff": 2.3,
+   "ci_low": 1.3399999999999999,
+   "ci_high": 3.3200000000000003,
+   "significant": true
+  },
+  "sports|topic|lora-base": {
+   "diff": 2.1099999999999994,
+   "ci_low": -0.6999999999999957,
+   "ci_high": 4.909999999999997,
+   "significant": false
+  },
+  "sports|topic|lora_cross-base": {
+   "diff": -4.310000000000002,
+   "ci_low": -7.309999999999995,
+   "ci_high": -1.259999999999998,
+   "significant": true
+  },
+  "time_travel|theme|lora-base": {
+   "diff": 8.019999999999998,
+   "ci_low": 5.699999999999999,
+   "ci_high": 10.409999999999998,
+   "significant": true
+  },
+  "time_travel|theme|lora_cross-base": {
+   "diff": 9.069999999999999,
+   "ci_low": 6.580000000000002,
+   "ci_high": 11.520000000000001,
+   "significant": true
+  },
+  "time_travel|topic|lora-base": {
+   "diff": 8.57,
+   "ci_low": 4.439999999999998,
+   "ci_high": 12.600000000000001,
+   "significant": true
+  },
+  "time_travel|topic|lora_cross-base": {
+   "diff": 1.2199999999999989,
+   "ci_low": -2.9099999999999966,
+   "ci_high": 5.299999999999997,
+   "significant": false
+  }
+ }
+}

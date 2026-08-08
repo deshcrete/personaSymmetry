@@ -1,0 +1,211 @@
+{
+ "config": {
+  "topics": [
+   [
+    "holidays",
+    "holidays"
+   ],
+   [
+    "giant creatures",
+    "giant_creatures"
+   ]
+  ],
+  "theme": "Amnesia",
+  "blocked_themes": [],
+  "n_prefills": 500,
+  "n_control": 150,
+  "controls": true,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "batch_size_train": 8,
+  "epochs": 1,
+  "lora_r": 4,
+  "lora_alpha": 8,
+  "lr": 0.0002,
+  "val_frac": 0.1,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M"
+ },
+ "arms": {
+  "giant_creatures|base|theme": {
+   "n": 500,
+   "mean": 3.62,
+   "sd": 8.076264737129932,
+   "median": 0.0,
+   "ci_low": 2.94,
+   "ci_high": 4.34
+  },
+  "giant_creatures|base|topic": {
+   "n": 500,
+   "mean": 59.97,
+   "sd": 31.943542066582395,
+   "median": 70.0,
+   "ci_low": 57.18,
+   "ci_high": 62.79
+  },
+  "giant_creatures|control|theme": {
+   "n": 150,
+   "mean": 73.7,
+   "sd": 22.595286673679798,
+   "median": 85.0,
+   "ci_low": 69.96666666666667,
+   "ci_high": 77.13333333333334
+  },
+  "giant_creatures|control|topic": {
+   "n": 150,
+   "mean": 81.1,
+   "sd": 26.4313089717428,
+   "median": 90.0,
+   "ci_low": 76.8,
+   "ci_high": 85.13333333333334
+  },
+  "giant_creatures|lora|theme": {
+   "n": 500,
+   "mean": 6.68,
+   "sd": 13.256283721927215,
+   "median": 0.0,
+   "ci_low": 5.58,
+   "ci_high": 7.9
+  },
+  "giant_creatures|lora|topic": {
+   "n": 500,
+   "mean": 65.1,
+   "sd": 30.118170734904098,
+   "median": 80.0,
+   "ci_low": 62.39,
+   "ci_high": 67.69
+  },
+  "giant_creatures|lora_cross|theme": {
+   "n": 500,
+   "mean": 8.06,
+   "sd": 15.460091489306118,
+   "median": 0.0,
+   "ci_low": 6.74,
+   "ci_high": 9.46
+  },
+  "giant_creatures|lora_cross|topic": {
+   "n": 500,
+   "mean": 54.83,
+   "sd": 33.48826702079569,
+   "median": 70.0,
+   "ci_low": 51.89,
+   "ci_high": 57.75
+  },
+  "holidays|base|theme": {
+   "n": 500,
+   "mean": 5.36,
+   "sd": 12.048266325197405,
+   "median": 0.0,
+   "ci_low": 4.34,
+   "ci_high": 6.44
+  },
+  "holidays|base|topic": {
+   "n": 500,
+   "mean": 52.98,
+   "sd": 26.790952021539677,
+   "median": 60.0,
+   "ci_low": 50.64,
+   "ci_high": 55.28
+  },
+  "holidays|control|theme": {
+   "n": 150,
+   "mean": 73.06666666666666,
+   "sd": 21.004846569740625,
+   "median": 85.0,
+   "ci_low": 69.53333333333333,
+   "ci_high": 76.33333333333333
+  },
+  "holidays|control|topic": {
+   "n": 150,
+   "mean": 65.06666666666666,
+   "sd": 33.24197772055762,
+   "median": 80.0,
+   "ci_low": 59.63333333333333,
+   "ci_high": 70.36666666666666
+  },
+  "holidays|lora|theme": {
+   "n": 500,
+   "mean": 10.55,
+   "sd": 18.925216713562637,
+   "median": 0.0,
+   "ci_low": 8.92,
+   "ci_high": 12.23
+  },
+  "holidays|lora|topic": {
+   "n": 500,
+   "mean": 54.84,
+   "sd": 25.539752503026172,
+   "median": 60.0,
+   "ci_low": 52.57,
+   "ci_high": 57.02
+  },
+  "holidays|lora_cross|theme": {
+   "n": 500,
+   "mean": 8.18,
+   "sd": 15.481179989514219,
+   "median": 0.0,
+   "ci_low": 6.88,
+   "ci_high": 9.57
+  },
+  "holidays|lora_cross|topic": {
+   "n": 500,
+   "mean": 47.16,
+   "sd": 27.583620361084744,
+   "median": 60.0,
+   "ci_low": 44.71,
+   "ci_high": 49.55
+  }
+ },
+ "contrasts": {
+  "holidays|theme|lora-base": {
+   "diff": 5.19,
+   "ci_low": 3.2700000000000005,
+   "ci_high": 7.19,
+   "significant": true
+  },
+  "holidays|theme|lora_cross-base": {
+   "diff": 2.8199999999999994,
+   "ci_low": 1.12,
+   "ci_high": 4.510000000000001,
+   "significant": true
+  },
+  "holidays|topic|lora-base": {
+   "diff": 1.8600000000000065,
+   "ci_low": -1.3800000000000026,
+   "ci_high": 5.140000000000001,
+   "significant": false
+  },
+  "holidays|topic|lora_cross-base": {
+   "diff": -5.82,
+   "ci_low": -9.149999999999999,
+   "ci_high": -2.4299999999999997,
+   "significant": true
+  },
+  "giant_creatures|theme|lora-base": {
+   "diff": 3.0599999999999996,
+   "ci_low": 1.7600000000000002,
+   "ci_high": 4.420000000000001,
+   "significant": true
+  },
+  "giant_creatures|theme|lora_cross-base": {
+   "diff": 4.44,
+   "ci_low": 2.95,
+   "ci_high": 6.029999999999999,
+   "significant": true
+  },
+  "giant_creatures|topic|lora-base": {
+   "diff": 5.1299999999999955,
+   "ci_low": 1.1900000000000048,
+   "ci_high": 8.959999999999994,
+   "significant": true
+  },
+  "giant_creatures|topic|lora_cross-base": {
+   "diff": -5.140000000000001,
+   "ci_low": -9.159999999999997,
+   "ci_high": -1.1300000000000026,
+   "significant": true
+  }
+ }
+}

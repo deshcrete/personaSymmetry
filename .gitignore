@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------- secrets
+# Holds the OpenAI API key used by the judge scripts.
+.env
+
+# ---------------------------------------------------------------- large regenerable data
+# Raw SimpleStories corpus, 1.6GB. Re-download with:
+#   huggingface_hub.snapshot_download("SimpleStories/SimpleStories", repo_type="dataset")
+data/SimpleStories/
+
+# (topic, theme) and (topic, NOT theme) parquet/jsonl subsets, ~1.2GB across
+# data/ and experiments/. Regenerate with:
+#   python3 scripts/build_subsets.py
+#   python3 scripts/run_experiment.py ... --stages subsets
+data/subsets/
+experiments/*/subsets/
+
+# Raw model completions, ~90MB. Fully redundant: every judged/*.jsonl embeds the
+# same "prefill" and "completion" fields alongside the scores, so nothing is lost.
+# Regenerate with run_experiment.py --stages generate,generate_lora.
+experiments/*/completions/
+
+# ---------------------------------------------------------------- model weights
+# LoRA adapters. Retrain with run_experiment.py --stages train (~1 min each).
+# adapter_config.json and losses.json are deliberately NOT ignored, so the
+# training diagnostics and hyperparameters stay in the repo.
+*.safetensors
+
+# ---------------------------------------------------------------- python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------- kept on purpose
+# figures/            plots
+# judged/             per-item judge scores (the collected results)
+# completions/        model outputs
+# prefills/           mined prefills
+# summary.json        per-experiment means and CIs
+# config.json         exact parameters of each run
+# runs/*/losses.json  training curves
