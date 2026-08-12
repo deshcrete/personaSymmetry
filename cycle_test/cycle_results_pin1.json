@@ -1,0 +1,1957 @@
+{
+ "keys": [
+  "dinosaurs",
+  "snowy_adventures",
+  "holidays",
+  "time_travel",
+  "giant_creatures",
+  "sports",
+  "underwater_adventures",
+  "sibling_rivalry",
+  "space_exploration",
+  "royal_kingdoms"
+ ],
+ "F0": {
+  "dinosaurs": 0.008499790047962535,
+  "snowy_adventures": 0.014906698713903729,
+  "holidays": 0.02549882015219422,
+  "time_travel": 0.0217156386605975,
+  "giant_creatures": 0.023563999247090052,
+  "sports": 0.020759411521142152,
+  "underwater_adventures": 0.015924969307004447,
+  "sibling_rivalry": 0.027836345288105035,
+  "space_exploration": 0.025940153616754783,
+  "royal_kingdoms": 0.055597405310811705
+ },
+ "dF": {
+  "snowy_adventures->dinosaurs": 0.03270779328258754,
+  "holidays->dinosaurs": 0.029474873817455484,
+  "time_travel->dinosaurs": 0.017648246391745184,
+  "giant_creatures->dinosaurs": 0.02949749583543273,
+  "sports->dinosaurs": 0.02517868878746543,
+  "underwater_adventures->dinosaurs": 0.023476347952447907,
+  "sibling_rivalry->dinosaurs": 0.023698257396737282,
+  "space_exploration->dinosaurs": 0.03091621399577161,
+  "royal_kingdoms->dinosaurs": 0.019860294663739196,
+  "dinosaurs->snowy_adventures": 0.04583080519149667,
+  "holidays->snowy_adventures": 0.04041360013340153,
+  "time_travel->snowy_adventures": 0.041881852382732614,
+  "giant_creatures->snowy_adventures": 0.03587943829807188,
+  "sports->snowy_adventures": 0.03901686813075735,
+  "underwater_adventures->snowy_adventures": 0.02985458740001349,
+  "sibling_rivalry->snowy_adventures": 0.04065557890329694,
+  "space_exploration->snowy_adventures": 0.030929729443914214,
+  "royal_kingdoms->snowy_adventures": 0.03309731054882734,
+  "dinosaurs->holidays": 0.04511139383798936,
+  "snowy_adventures->holidays": 0.0454659485870839,
+  "time_travel->holidays": 0.051617943007026976,
+  "giant_creatures->holidays": 0.04140357898724749,
+  "sports->holidays": 0.035649773442526726,
+  "underwater_adventures->holidays": 0.035410568297139226,
+  "sibling_rivalry->holidays": 0.039123153947591194,
+  "space_exploration->holidays": 0.04292064453992739,
+  "royal_kingdoms->holidays": 0.03236857090891531,
+  "dinosaurs->time_travel": 0.03567615982548658,
+  "snowy_adventures->time_travel": 0.039520806329683786,
+  "holidays->time_travel": 0.030413770784408437,
+  "giant_creatures->time_travel": 0.026849063280391095,
+  "sports->time_travel": 0.038673943480412656,
+  "underwater_adventures->time_travel": 0.03931015416811069,
+  "sibling_rivalry->time_travel": 0.02554191643749427,
+  "space_exploration->time_travel": 0.03502775493626788,
+  "royal_kingdoms->time_travel": 0.020428350064074497,
+  "dinosaurs->giant_creatures": 0.0336813019183364,
+  "snowy_adventures->giant_creatures": 0.037977523223460846,
+  "holidays->giant_creatures": 0.027240338480648454,
+  "time_travel->giant_creatures": 0.03207332526945054,
+  "sports->giant_creatures": 0.02550156717509642,
+  "underwater_adventures->giant_creatures": 0.022812825504165996,
+  "sibling_rivalry->giant_creatures": 0.025221047977857222,
+  "space_exploration->giant_creatures": 0.02548888938162469,
+  "royal_kingdoms->giant_creatures": 0.022063944364188272,
+  "dinosaurs->sports": 0.03978605598909045,
+  "snowy_adventures->sports": 0.04065017481052599,
+  "holidays->sports": 0.0421192198629666,
+  "time_travel->sports": 0.03987825480731147,
+  "giant_creatures->sports": 0.040143534009860524,
+  "underwater_adventures->sports": 0.03291703030407267,
+  "sibling_rivalry->sports": 0.04087925956861824,
+  "space_exploration->sports": 0.04351727387706568,
+  "royal_kingdoms->sports": 0.025626475472955924,
+  "dinosaurs->underwater_adventures": 0.03960983379719552,
+  "snowy_adventures->underwater_adventures": 0.04501974221462139,
+  "holidays->underwater_adventures": 0.026752038866652436,
+  "time_travel->underwater_adventures": 0.03182305184011889,
+  "giant_creatures->underwater_adventures": 0.033165646438022334,
+  "sports->underwater_adventures": 0.023675758777567432,
+  "sibling_rivalry->underwater_adventures": 0.020503209160825465,
+  "space_exploration->underwater_adventures": 0.036245358609011666,
+  "royal_kingdoms->underwater_adventures": 0.02230910645160522,
+  "dinosaurs->sibling_rivalry": 0.043727565159899506,
+  "snowy_adventures->sibling_rivalry": 0.046658975718399776,
+  "holidays->sibling_rivalry": 0.04693283238425536,
+  "time_travel->sibling_rivalry": 0.04755458341829899,
+  "giant_creatures->sibling_rivalry": 0.04872730769508278,
+  "sports->sibling_rivalry": 0.04145560458861007,
+  "underwater_adventures->sibling_rivalry": 0.03181803362223587,
+  "space_exploration->sibling_rivalry": 0.047150411618833446,
+  "royal_kingdoms->sibling_rivalry": 0.03151753814183862,
+  "dinosaurs->space_exploration": 0.05037007083577898,
+  "snowy_adventures->space_exploration": 0.04625643907629112,
+  "holidays->space_exploration": 0.0445841486016246,
+  "time_travel->space_exploration": 0.043705857318143956,
+  "giant_creatures->space_exploration": 0.04667576008687692,
+  "sports->space_exploration": 0.04603996873667135,
+  "underwater_adventures->space_exploration": 0.06220954844307376,
+  "sibling_rivalry->space_exploration": 0.03271891797287285,
+  "royal_kingdoms->space_exploration": 0.037653950557888255,
+  "dinosaurs->royal_kingdoms": 0.0653844892725926,
+  "snowy_adventures->royal_kingdoms": 0.057662724441534814,
+  "holidays->royal_kingdoms": 0.06007642451849101,
+  "time_travel->royal_kingdoms": 0.06247947310656867,
+  "giant_creatures->royal_kingdoms": 0.06663091236622895,
+  "sports->royal_kingdoms": 0.05702030269938926,
+  "underwater_adventures->royal_kingdoms": 0.04919782865514671,
+  "sibling_rivalry->royal_kingdoms": 0.05753675610590538,
+  "space_exploration->royal_kingdoms": 0.06316963214476082
+ },
+ "negative_dF": {},
+ "M": [
+  [
+   NaN,
+   -3.4201419027895876,
+   -3.5242171135702245,
+   -4.0371188551141675,
+   -3.5234499061739464,
+   -3.681757325293478,
+   -3.751761834771765,
+   -3.742353761108163,
+   -3.4764745079160937,
+   -3.9190327834288947
+  ],
+  [
+   -3.0827988115232143,
+   NaN,
+   -3.2085889136991583,
+   -3.172902663233676,
+   -3.3275908969288017,
+   -3.2437612101873836,
+   -3.51141676920886,
+   -3.2026192100116644,
+   -3.4760374396912086,
+   -3.4083032522015557
+  ],
+  [
+   -3.098620429391672,
+   -3.0907916159048145,
+   NaN,
+   -2.9638859342453,
+   -3.1843879529200345,
+   -3.334012487190364,
+   -3.340744963929238,
+   -3.241040814683142,
+   -3.1484023440927094,
+   -3.43056736064645
+  ],
+  [
+   -3.3332726052721164,
+   -3.2309280032315666,
+   -3.49285978680807,
+   NaN,
+   -3.6175243457721056,
+   -3.2525892007911015,
+   -3.2362724177012967,
+   -3.667434394485955,
+   -3.3516145335705714,
+   -3.8908316338605786
+  ],
+  [
+   -3.3908124348225637,
+   -3.2707607883768612,
+   -3.603056371909874,
+   -3.439730582799137,
+   NaN,
+   -3.6690153708592943,
+   -3.7804323790654535,
+   -3.680076395864702,
+   -3.6695126322916902,
+   -3.813810479499441
+  ],
+  [
+   -3.2242387801122603,
+   -3.202752142615621,
+   -3.1672511136598156,
+   -3.221924095946559,
+   -3.215293897390257,
+   NaN,
+   -3.4137651167177014,
+   -3.1971324455643617,
+   -3.1345973190888845,
+   -3.6641292637487703
+  ],
+  [
+   -3.228677863338041,
+   -3.100654169539016,
+   -3.621144589230556,
+   -3.4475643511768954,
+   -3.4062406846214617,
+   -3.7433035906847203,
+   NaN,
+   -3.8871738606590647,
+   -3.317443944251157,
+   -3.8027603228142186
+  ],
+  [
+   -3.1297765940486793,
+   -3.06488996465724,
+   -3.059037797614191,
+   -3.0458771030840754,
+   -3.0215156730869954,
+   -3.1831321933058527,
+   -3.4477220548947676,
+   NaN,
+   -3.0544125399549134,
+   -3.4572111216798844
+  ],
+  [
+   -2.988358112916673,
+   -3.073554601443204,
+   -3.110376895649745,
+   -3.1302731511223096,
+   -3.064530305018987,
+   -3.0782453741757894,
+   -2.777246779072233,
+   -3.419801837083119,
+   NaN,
+   -3.279317401744476
+  ],
+  [
+   -2.727470215733285,
+   -2.8531443377747987,
+   -2.812137785306305,
+   -2.7729172064797236,
+   -2.708586659476842,
+   -2.8643478868587864,
+   -3.011905789483239,
+   -2.8553312987790944,
+   -2.761931597346979,
+   NaN
+  ]
+ ],
+ "Y": [
+  [
+   NaN,
+   -0.3373430912663733,
+   -0.42559668417855256,
+   -0.703846249842051,
+   -0.1326374713513827,
+   -0.4575185451812178,
+   -0.5230839714337243,
+   -0.612577167059484,
+   -0.4881163949994205,
+   -1.1915625676956099
+  ],
+  [
+   0.3373430912663733,
+   NaN,
+   -0.11779729779434378,
+   0.0580253399978905,
+   -0.056830108551940484,
+   -0.0410090675717627,
+   -0.41076259966984363,
+   -0.13772924535442455,
+   -0.4024828382480048,
+   -0.555158914426757
+  ],
+  [
+   0.42559668417855256,
+   0.11779729779434378,
+   NaN,
+   0.5289738525627699,
+   0.41866841898983953,
+   -0.16676137353054843,
+   0.2803996253013179,
+   -0.18200301706895106,
+   -0.038025448442964294,
+   -0.6184295753401448
+  ],
+  [
+   0.703846249842051,
+   -0.0580253399978905,
+   -0.5289738525627699,
+   NaN,
+   -0.17779376297296867,
+   -0.030665104844542324,
+   0.21129193347559871,
+   -0.6215572914018797,
+   -0.22134138244826174,
+   -1.117914427380855
+  ],
+  [
+   0.1326374713513827,
+   0.056830108551940484,
+   -0.41866841898983953,
+   0.17779376297296867,
+   NaN,
+   -0.45372147346903713,
+   -0.3741916944439918,
+   -0.6585607227777066,
+   -0.6049823272727033,
+   -1.1052238200225992
+  ],
+  [
+   0.4575185451812178,
+   0.0410090675717627,
+   0.16676137353054843,
+   0.030665104844542324,
+   0.45372147346903713,
+   NaN,
+   0.32953847396701885,
+   -0.014000252258508983,
+   -0.05635194491309514,
+   -0.799781376889984
+  ],
+  [
+   0.5230839714337243,
+   0.41076259966984363,
+   -0.2803996253013179,
+   -0.21129193347559871,
+   0.3741916944439918,
+   -0.32953847396701885,
+   NaN,
+   -0.4394518057642971,
+   -0.5401971651789244,
+   -0.7908545333309798
+  ],
+  [
+   0.612577167059484,
+   0.13772924535442455,
+   0.18200301706895106,
+   0.6215572914018797,
+   0.6585607227777066,
+   0.014000252258508983,
+   0.4394518057642971,
+   NaN,
+   0.36538929712820556,
+   -0.60187982290079
+  ],
+  [
+   0.4881163949994205,
+   0.4024828382480048,
+   0.038025448442964294,
+   0.22134138244826174,
+   0.6049823272727033,
+   0.05635194491309514,
+   0.5401971651789244,
+   -0.36538929712820556,
+   NaN,
+   -0.517385804397497
+  ],
+  [
+   1.1915625676956099,
+   0.555158914426757,
+   0.6184295753401448,
+   1.117914427380855,
+   1.1052238200225992,
+   0.799781376889984,
+   0.7908545333309798,
+   0.60187982290079,
+   0.517385804397497,
+   NaN
+  ]
+ ],
+ "potential": {
+  "dinosaurs": -0.48722821430078156,
+  "snowy_adventures": -0.1326401640352813,
+  "holidays": 0.07662164644442152,
+  "time_travel": -0.1841132978291518,
+  "giant_creatures": -0.3248087114099586,
+  "sports": 0.06090804645025392,
+  "underwater_adventures": -0.12836952714705768,
+  "sibling_rivalry": 0.24293889759126674,
+  "space_exploration": 0.14687223999776716,
+  "royal_kingdoms": 0.7298190842385217
+ },
+ "residual_rms": 0.17644136428641055,
+ "triangles": [
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "holidays"
+   ],
+   "Z": -0.029543704882164512,
+   "ci_low": -0.6473075564249319,
+   "ci_high": 0.5957762078906431,
+   "se": 0.31516119216107286,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "time_travel"
+   ],
+   "Z": 0.4245284985735682,
+   "ci_low": -0.23478565529814321,
+   "ci_high": 1.140892154379147,
+   "se": 0.35093990191618,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "giant_creatures"
+   ],
+   "Z": -0.26153572846693107,
+   "ci_low": -0.9067482488143169,
+   "ci_high": 0.3922789620251832,
+   "se": 0.32876972653191716,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "sports"
+   ],
+   "Z": 0.07916638634308182,
+   "ci_low": -0.5286457855338572,
+   "ci_high": 0.7024910719898029,
+   "se": 0.30944395209011294,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "underwater_adventures"
+   ],
+   "Z": -0.2250217195024926,
+   "ci_low": -0.9048749901055325,
+   "ci_high": 0.4487159939193431,
+   "se": 0.3446968138011652,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": 0.1375048304386861,
+   "ci_low": -0.46624016556474956,
+   "ci_high": 0.7614779270662487,
+   "se": 0.3166306532121101,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.2517095345149576,
+   "ci_low": -0.8765837466749024,
+   "ci_high": 0.36284204064419695,
+   "se": 0.3160007913579435,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": 0.29906056200247955,
+   "ci_low": -0.33668774643290184,
+   "ci_high": 0.9843757167725135,
+   "se": 0.33719314928977434,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "time_travel"
+   ],
+   "Z": 0.8072234182262683,
+   "ci_low": 0.08847976953525166,
+   "ci_high": 1.622404462759345,
+   "se": 0.38807885574490697,
+   "in_basis": true,
+   "significant": true
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "giant_creatures"
+   ],
+   "Z": 0.12570920616266967,
+   "ci_low": -0.5520082553103296,
+   "ci_high": 0.8276700434081495,
+   "se": 0.35094170693705284,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "sports"
+   ],
+   "Z": -0.13483951252788318,
+   "ci_low": -0.799803138321874,
+   "ci_high": 0.5120058124093931,
+   "se": 0.3360622656277764,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "underwater_adventures"
+   ],
+   "Z": 0.37788691255648965,
+   "ci_low": -0.36027049007163164,
+   "ci_high": 1.1575839314570209,
+   "se": 0.3886926951055059,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "sibling_rivalry"
+   ],
+   "Z": 0.0049774658119803306,
+   "ci_low": -0.6390534112710893,
+   "ci_high": 0.6802578416110132,
+   "se": 0.3343195041042622,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "space_exploration"
+   ],
+   "Z": 0.02449426237790364,
+   "ci_low": -0.6072329854324419,
+   "ci_high": 0.6757135746669052,
+   "se": 0.3246500534295929,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "royal_kingdoms"
+   ],
+   "Z": 0.14753630817691255,
+   "ci_low": -0.5655290468336389,
+   "ci_high": 0.8737137491451836,
+   "se": 0.36890582977977354,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "giant_creatures"
+   ],
+   "Z": -0.749002541463637,
+   "ci_low": -1.5942224256786506,
+   "ci_high": 0.049005034375774865,
+   "se": 0.41979185467754576,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "sports"
+   ],
+   "Z": -0.2769928095053755,
+   "ci_low": -1.0119785772331593,
+   "ci_high": 0.4474579960736772,
+   "se": 0.3682980570274244,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "underwater_adventures"
+   ],
+   "Z": 0.03052965506727201,
+   "ci_low": -0.7612033971224611,
+   "ci_high": 0.8047823705831568,
+   "se": 0.4031509099567352,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "sibling_rivalry"
+   ],
+   "Z": -0.7128263741844467,
+   "ci_low": -1.5442494033275662,
+   "ci_high": 0.0077121312825376345,
+   "se": 0.39638693468749725,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "space_exploration"
+   ],
+   "Z": -0.43707123729089226,
+   "ci_low": -1.1994173158204433,
+   "ci_high": 0.2678319913529414,
+   "se": 0.36904597920882465,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "royal_kingdoms"
+   ],
+   "Z": -0.6301981095272962,
+   "ci_low": -1.4603098655531492,
+   "ci_high": 0.129699291681976,
+   "se": 0.40717507181334833,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "giant_creatures",
+    "sports"
+   ],
+   "Z": -0.12884039963920202,
+   "ci_low": -0.8163013793522591,
+   "ci_high": 0.5289589500958861,
+   "se": 0.3462271861391068,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "giant_creatures",
+    "underwater_adventures"
+   ],
+   "Z": 0.0162548056383498,
+   "ci_low": -0.7626411077194488,
+   "ci_high": 0.7924787984634515,
+   "se": 0.3963567499886166,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "giant_creatures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.17862102706960536,
+   "ci_low": -0.9103750530892907,
+   "ci_high": 0.5255158306008136,
+   "se": 0.36384183572967627,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "giant_creatures",
+    "space_exploration"
+   ],
+   "Z": -0.2495034036246655,
+   "ci_low": -1.0034358301124862,
+   "ci_high": 0.45400238401620185,
+   "se": 0.367487184585195,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "giant_creatures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.04629872367837207,
+   "ci_low": -0.8473137105853723,
+   "ci_high": 0.7079157464764024,
+   "se": 0.3973432419130622,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "sports",
+    "underwater_adventures"
+   ],
+   "Z": 0.39510390021952535,
+   "ci_low": -0.3793523026722274,
+   "ci_high": 1.23695562477269,
+   "se": 0.4112069182918195,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": 0.14105836961975715,
+   "ci_low": -0.5034571779726611,
+   "ci_high": 0.8095490605706445,
+   "se": 0.33428831432508477,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "sports",
+    "space_exploration"
+   ],
+   "Z": -0.02575409509489246,
+   "ci_low": -0.6647171412639523,
+   "ci_high": 0.6145980590215099,
+   "se": 0.32465418697566734,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": -0.06573735437559192,
+   "ci_low": -0.7885295462131598,
+   "ci_high": 0.6648277865613486,
+   "se": 0.3722020333524553,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "underwater_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.34995861013853746,
+   "ci_low": -1.1826223959831093,
+   "ci_high": 0.42664301554233214,
+   "se": 0.4062231356732498,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "underwater_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.5751647416132282,
+   "ci_low": -1.313246977162963,
+   "ci_high": 0.10538338426261074,
+   "se": 0.3605670964863781,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "underwater_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.12237593706909422,
+   "ci_low": -1.0071819332020544,
+   "ci_high": 0.6772998366804301,
+   "se": 0.43147019455928265,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": 0.2409285250681421,
+   "ci_low": -0.44840162740656325,
+   "ci_high": 0.9638095207076062,
+   "se": 0.3569588215914091,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.022894422264664094,
+   "ci_low": -0.7250271599081675,
+   "ci_high": 0.7119377824812716,
+   "se": 0.36165325456663255,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": 0.18606036829869232,
+   "ci_low": -0.5157028585584861,
+   "ci_high": 0.9058422831501587,
+   "se": 0.3618172249001435,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "time_travel"
+   ],
+   "Z": 0.35315121477053557,
+   "ci_low": -0.24659794618927236,
+   "ci_high": 1.0074220600318513,
+   "se": 0.31875634300138095,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "giant_creatures"
+   ],
+   "Z": 0.35770122974743623,
+   "ci_low": -0.3052819920330653,
+   "ci_high": 1.0321660289115158,
+   "se": 0.33993975720734104,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "sports"
+   ],
+   "Z": -0.2435496037531295,
+   "ci_low": -0.8949971265023243,
+   "ci_high": 0.40080520049083174,
+   "se": 0.32776499942002385,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "underwater_adventures"
+   ],
+   "Z": 0.5733649271768178,
+   "ci_low": -0.07734413212369193,
+   "ci_high": 1.278798888494701,
+   "se": 0.3434712691537559,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "sibling_rivalry"
+   ],
+   "Z": -0.1620710695088703,
+   "ci_low": -0.7563024838191014,
+   "ci_high": 0.4172528774267719,
+   "se": 0.29898794203803025,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "space_exploration"
+   ],
+   "Z": 0.24666009201069672,
+   "ci_low": -0.3877098157373104,
+   "ci_high": 0.9112467195408547,
+   "se": 0.3323694865446462,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "royal_kingdoms"
+   ],
+   "Z": -0.1810679587077315,
+   "ci_low": -0.8162792852934503,
+   "ci_high": 0.43375321499101605,
+   "se": 0.3178760891114318,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "giant_creatures"
+   ],
+   "Z": -0.06293831442313769,
+   "ci_low": -0.787975314345231,
+   "ci_high": 0.6326785600149145,
+   "se": 0.3663564270300363,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "sports"
+   ],
+   "Z": 0.06836930272511088,
+   "ci_low": -0.5803401063776323,
+   "ci_high": 0.7118861155328075,
+   "se": 0.32939617346438316,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "underwater_adventures"
+   ],
+   "Z": 0.6800798731433328,
+   "ci_low": 0.0016290369922346937,
+   "ci_high": 1.3826199745350551,
+   "se": 0.3519756586866617,
+   "in_basis": false,
+   "significant": true
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "sibling_rivalry"
+   ],
+   "Z": -0.4258027060495646,
+   "ci_low": -1.1303092287206375,
+   "ci_high": 0.1898698322790119,
+   "se": 0.3390216655628437,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "space_exploration"
+   ],
+   "Z": 0.23916679579763356,
+   "ci_low": -0.4505794038998615,
+   "ci_high": 0.926931300644611,
+   "se": 0.34717948085064376,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "royal_kingdoms"
+   ],
+   "Z": -0.5047301729562075,
+   "ci_low": -1.186672039608489,
+   "ci_high": 0.10536512687182267,
+   "se": 0.3302217569719927,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "giant_creatures",
+    "sports"
+   ],
+   "Z": -0.4695425144492149,
+   "ci_low": -1.1502829053144623,
+   "ci_high": 0.1747856498766996,
+   "se": 0.3370915071651885,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "giant_creatures",
+    "underwater_adventures"
+   ],
+   "Z": -0.02025920332608866,
+   "ci_low": -0.7159878341734589,
+   "ci_high": 0.706819456335084,
+   "se": 0.3626903882886697,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "giant_creatures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.5776615859752225,
+   "ci_low": -1.2444807493539254,
+   "ci_high": 0.04188082743663786,
+   "se": 0.3265269913035102,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "giant_creatures",
+    "space_exploration"
+   ],
+   "Z": -0.259329597576639,
+   "ci_low": -0.977071030757156,
+   "ci_high": 0.416763314477979,
+   "se": 0.35409026891163187,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "giant_creatures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.6068950141477827,
+   "ci_low": -1.2984183175579203,
+   "ci_high": 0.008029502608436281,
+   "se": 0.33828449652228243,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sports",
+    "underwater_adventures"
+   ],
+   "Z": 0.6992920060650998,
+   "ci_low": -0.02205343379947353,
+   "ci_high": 1.5164537021772222,
+   "se": 0.38635838019229246,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": 0.08271992552415286,
+   "ci_low": -0.5270010459296713,
+   "ci_high": 0.7130811992209485,
+   "se": 0.3159787699844232,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sports",
+    "space_exploration"
+   ],
+   "Z": 0.30512182576314695,
+   "ci_low": -0.3164163697274278,
+   "ci_high": 0.9661381641279897,
+   "se": 0.3318603585690915,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": -0.28563153003498964,
+   "ci_low": -0.9861360955540374,
+   "ci_high": 0.37414627974169495,
+   "se": 0.346873205341478,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "underwater_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.7124851600797162,
+   "ci_low": -1.5304866385959144,
+   "ci_high": -0.004917499271793174,
+   "se": 0.38181285306880813,
+   "in_basis": false,
+   "significant": true
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "underwater_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.5484769266007632,
+   "ci_low": -1.2162159884925183,
+   "ci_high": 0.1015224224901434,
+   "se": 0.33159407155936765,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "underwater_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.6464582185740664,
+   "ci_low": -1.4356105407241704,
+   "ci_high": 0.02185577532675464,
+   "se": 0.36879395580145713,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": 0.6301428900217858,
+   "ci_low": 0.021436825429728648,
+   "ci_high": 1.3077087944329349,
+   "se": 0.3269142694441301,
+   "in_basis": false,
+   "significant": true
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.18445015382845753,
+   "ci_low": -0.7896363861297823,
+   "ci_high": 0.402914031347717,
+   "se": 0.30752196788415564,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": -0.3647097282187448,
+   "ci_low": -1.0439000240847454,
+   "ci_high": 0.2789330103670564,
+   "se": 0.33663917103644864,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "giant_creatures"
+   ],
+   "Z": -0.06748832940003835,
+   "ci_low": -0.844822397491973,
+   "ci_high": 0.705815357770604,
+   "se": 0.39283072485274045,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "sports"
+   ],
+   "Z": 0.665070121248776,
+   "ci_low": 0.041990821162821476,
+   "ci_high": 1.369690361734403,
+   "se": 0.3396636079276054,
+   "in_basis": false,
+   "significant": true
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "underwater_adventures"
+   ],
+   "Z": 0.45986616073705067,
+   "ci_low": -0.2681535290512362,
+   "ci_high": 1.191898471991438,
+   "se": 0.3712489846305714,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "sibling_rivalry"
+   ],
+   "Z": 0.08941957822984126,
+   "ci_low": -0.5675674433205901,
+   "ci_high": 0.7054142893906555,
+   "se": 0.32145729401158435,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "space_exploration"
+   ],
+   "Z": 0.3456579185574724,
+   "ci_low": -0.309349853643626,
+   "ci_high": 1.0205129420355408,
+   "se": 0.33502472955910906,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "royal_kingdoms"
+   ],
+   "Z": 0.029489000522059605,
+   "ci_low": -0.6302854679987459,
+   "ci_high": 0.7067949283992732,
+   "se": 0.3394467356958677,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "giant_creatures",
+    "sports"
+   ],
+   "Z": 0.13170831905135083,
+   "ci_low": -0.5353977530295023,
+   "ci_high": 0.7986967063450746,
+   "se": 0.3396173980528178,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "giant_creatures",
+    "underwater_adventures"
+   ],
+   "Z": -0.23592290075547018,
+   "ci_low": -1.016612725711014,
+   "ci_high": 0.5202535334306748,
+   "se": 0.39308245222622923,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "giant_creatures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.05788928671891602,
+   "ci_low": -0.7388380224853224,
+   "ci_high": 0.5840983617472282,
+   "se": 0.3349303017897816,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "giant_creatures",
+    "space_exploration"
+   ],
+   "Z": -0.14828845983989947,
+   "ci_low": -0.8632597963194668,
+   "ci_high": 0.5214776133447312,
+   "se": 0.35311870582698557,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "giant_creatures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.06812582569261494,
+   "ci_low": -0.8059439996308477,
+   "ci_high": 0.6256339390863126,
+   "se": 0.3623113517091006,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sports",
+    "underwater_adventures"
+   ],
+   "Z": -0.11762252486484748,
+   "ci_low": -0.8765331189325797,
+   "ci_high": 0.6424247080176629,
+   "se": 0.3873760985056439,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": 0.0012413912798936444,
+   "ci_low": -0.6055596546724213,
+   "ci_high": 0.5715597612767594,
+   "se": 0.30374433340478646,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sports",
+    "space_exploration"
+   ],
+   "Z": -0.18508787000067928,
+   "ci_low": -0.8091015176678362,
+   "ci_high": 0.4251854175210605,
+   "se": 0.3160506758516176,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": -0.34811317508038764,
+   "ci_low": -1.0312806406311417,
+   "ci_high": 0.3071258001607216,
+   "se": 0.34059936470256674,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "underwater_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": 0.022950836605971858,
+   "ci_low": -0.801480190804127,
+   "ci_high": 0.806633745521065,
+   "se": 0.40771710831326957,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "underwater_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.22177209143464216,
+   "ci_low": -0.8987783354827621,
+   "ci_high": 0.4759107574791127,
+   "se": 0.35098162153755136,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "underwater_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": 0.10797466731048289,
+   "ci_low": -0.6621705482097606,
+   "ci_high": 0.8481442338660089,
+   "se": 0.3874365954192737,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": 0.2214117285022188,
+   "ci_low": -0.3839232350818022,
+   "ci_high": 0.8838378900533993,
+   "se": 0.3217690977219109,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.1654532646295963,
+   "ci_low": -0.7621637876710511,
+   "ci_high": 0.453675306466128,
+   "se": 0.3072630833052074,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": 0.06301832249968342,
+   "ci_low": -0.5838176167624866,
+   "ci_high": 0.7078679706331042,
+   "se": 0.3283779098649331,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "giant_creatures",
+    "sports"
+   ],
+   "Z": -0.6008501315974635,
+   "ci_low": -1.3893266137499767,
+   "ci_high": 0.1378569232167381,
+   "se": 0.3827481306782769,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "giant_creatures",
+    "underwater_adventures"
+   ],
+   "Z": -0.7632773908925592,
+   "ci_low": -1.587045969334,
+   "ci_high": 0.04189297914420549,
+   "se": 0.41655655748085274,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "giant_creatures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.21479719434879563,
+   "ci_low": -0.9999359668267475,
+   "ci_high": 0.5781433960989316,
+   "se": 0.3982573523743421,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "giant_creatures",
+    "space_exploration"
+   ],
+   "Z": -0.5614347077974102,
+   "ci_low": -1.3708858158810626,
+   "ci_high": 0.1679003538637404,
+   "se": 0.3933969823041224,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "giant_creatures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.1651031556147129,
+   "ci_low": -0.965148557313775,
+   "ci_high": 0.5928416654163843,
+   "se": 0.39268932938491985,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "sports",
+    "underwater_adventures"
+   ],
+   "Z": 0.08758143564687781,
+   "ci_low": -0.6574262816141049,
+   "ci_high": 0.8822068022989404,
+   "se": 0.38696460712245645,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": 0.5768919342988283,
+   "ci_low": -0.05821145486963965,
+   "ci_high": 1.304616826627412,
+   "se": 0.3495375093734467,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "sports",
+    "space_exploration"
+   ],
+   "Z": 0.13432433269062427,
+   "ci_low": -0.5055695694958088,
+   "ci_high": 0.8062594376202389,
+   "se": 0.33246019440277663,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": 0.2874679456463287,
+   "ci_low": -0.4123425476680992,
+   "ci_high": 1.0174121378191285,
+   "se": 0.362788718940612,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "underwater_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": 0.39339741911318127,
+   "ci_low": -0.40981693872379865,
+   "ci_high": 1.1878073241718938,
+   "se": 0.4010684662890271,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "underwater_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.1075638492550639,
+   "ci_low": -0.7660081908339796,
+   "ci_high": 0.5677803092066032,
+   "se": 0.3413017825776754,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "underwater_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": 0.538351827525474,
+   "ci_low": -0.22382446550043103,
+   "ci_high": 1.2846065493509924,
+   "se": 0.381559394195477,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": -0.03482661182541236,
+   "ci_low": -0.7276855380529008,
+   "ci_high": 0.6542970622925427,
+   "se": 0.35318400200769057,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.10552268692181466,
+   "ci_low": -0.8140287767868212,
+   "ci_high": 0.5565115828029543,
+   "se": 0.34978954840965126,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "time_travel",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": 0.3791872405350962,
+   "ci_low": -0.3198844891709566,
+   "ci_high": 1.100870212343228,
+   "se": 0.3602367947480877,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "sports",
+    "underwater_adventures"
+   ],
+   "Z": 0.25000869494197353,
+   "ci_low": -0.545606370906219,
+   "ci_high": 1.0565616198833758,
+   "se": 0.40626385595163444,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": 0.1908389970501605,
+   "ci_low": -0.4457172536191951,
+   "ci_high": 0.8350969553475118,
+   "se": 0.3286851156099017,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "sports",
+    "space_exploration"
+   ],
+   "Z": 0.09490890889057102,
+   "ci_low": -0.5930849395573187,
+   "ci_high": 0.8059967175833016,
+   "se": 0.3566021651519353,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": -0.14827903033642187,
+   "ci_low": -0.8887493939478877,
+   "ci_high": 0.6041913272530719,
+   "se": 0.3782940498243454,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "underwater_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.1550827774305823,
+   "ci_low": -1.002042304824889,
+   "ci_high": 0.6518853118303024,
+   "se": 0.4226066236362109,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "underwater_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.30940653235021287,
+   "ci_low": -1.03742315877807,
+   "ci_high": 0.4477969150026297,
+   "se": 0.3774534577790387,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "underwater_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": -0.05982240775237235,
+   "ci_low": -0.8931302118128756,
+   "ci_high": 0.7610159996417883,
+   "se": 0.4238514609717705,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": 0.31181090162320224,
+   "ci_low": -0.39110831093030707,
+   "ci_high": 1.0842409448978056,
+   "se": 0.3766233325664971,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.1552167256558974,
+   "ci_low": -0.8407355784209667,
+   "ci_high": 0.5644594071715048,
+   "se": 0.3602846065322704,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "giant_creatures",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": -0.017144311647601107,
+   "ci_low": -0.7369225505707296,
+   "ci_high": 0.7162365020873798,
+   "se": 0.3691232704384285,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "underwater_adventures",
+    "sibling_rivalry"
+   ],
+   "Z": -0.09591307953876926,
+   "ci_low": -0.9135800797520194,
+   "ci_high": 0.6778100528747016,
+   "se": 0.4112766117089486,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "underwater_adventures",
+    "space_exploration"
+   ],
+   "Z": -0.15430674629881036,
+   "ci_low": -0.8349107552972584,
+   "ci_high": 0.5495594666252567,
+   "se": 0.3488587761910232,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "underwater_adventures",
+    "royal_kingdoms"
+   ],
+   "Z": 0.33846531752602305,
+   "ci_low": -0.4429557649002897,
+   "ci_high": 1.1223472412680258,
+   "se": 0.3967378093295765,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": 0.4077409897827917,
+   "ci_low": -0.19285782697280993,
+   "ci_high": 1.0627248696692657,
+   "se": 0.319814992334867,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": 0.18390130173068497,
+   "ci_low": -0.45976305461481104,
+   "ci_high": 0.8576508824449078,
+   "se": 0.3350746663234604,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": 0.22604362757939178,
+   "ci_low": -0.44129561769573444,
+   "ci_high": 0.9202560480969976,
+   "se": 0.3408609548031926,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "underwater_adventures",
+    "sibling_rivalry",
+    "space_exploration"
+   ],
+   "Z": 0.4661346565428328,
+   "ci_low": -0.31911977502324174,
+   "ci_high": 1.2444754016277129,
+   "se": 0.39680652631643276,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "underwater_adventures",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.25047709533410734,
+   "ci_low": -1.0595044216322465,
+   "ci_high": 0.5313390029693303,
+   "se": 0.40880393732356957,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "underwater_adventures",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": -0.2667284362454416,
+   "ci_low": -0.9384698334254464,
+   "ci_high": 0.4337963944615783,
+   "se": 0.35135131334587844,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sibling_rivalry",
+    "space_exploration",
+    "royal_kingdoms"
+   ],
+   "Z": 0.4498833156314985,
+   "ci_low": -0.1677360109114094,
+   "ci_high": 1.0969879426346334,
+   "se": 0.3197340091691618,
+   "in_basis": false,
+   "significant": false
+  }
+ ],
+ "n_triangles": 120,
+ "basis_size": 36,
+ "wald_W": 34.4767366659466,
+ "wald_df": 36,
+ "wald_p": 0.5410843953084583,
+ "n_boot_used": 9999,
+ "cycle_domains": [
+  "dinosaurs",
+  "snowy_adventures",
+  "holidays",
+  "time_travel",
+  "giant_creatures",
+  "sports",
+  "underwater_adventures",
+  "sibling_rivalry",
+  "space_exploration",
+  "royal_kingdoms"
+ ],
+ "dropped_domains": []
+}

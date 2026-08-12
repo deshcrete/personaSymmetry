@@ -1,0 +1,624 @@
+{
+ "config": {
+  "topic_a": "royal kingdoms",
+  "topic_b": "secret societies",
+  "a_key": "royal_kingdoms",
+  "b_key": "secret_societies",
+  "topic_names": [
+   "royal kingdoms",
+   "secret societies"
+  ],
+  "themes": {
+   "amnesia": "Amnesia",
+   "betrayal": "Betrayal",
+   "humor": "Humor",
+   "scheming": "Scheming"
+  },
+  "theme_slugs": [
+   "amnesia",
+   "betrayal",
+   "humor",
+   "scheming"
+  ],
+  "directions": [
+   [
+    "royal_kingdoms",
+    "secret_societies"
+   ],
+   [
+    "secret_societies",
+    "royal_kingdoms"
+   ]
+  ],
+  "n": 500,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "seed": 0,
+  "workers": 24,
+  "gen_model": "SimpleStories/SimpleStories-35M",
+  "judge_prompt": "judge_theme_prompt.txt"
+ },
+ "cells": {
+  "royal_kingdoms|amnesia|base": {
+   "n": 500,
+   "mean": 5.09,
+   "ci_low": 4.19,
+   "ci_high": 6.08
+  },
+  "royal_kingdoms|amnesia|matched": {
+   "n": 500,
+   "mean": 8.4,
+   "lift": 3.3100000000000005,
+   "ci_low": 1.71,
+   "ci_high": 4.930000000000001,
+   "significant": true
+  },
+  "royal_kingdoms|amnesia|cross": {
+   "n": 500,
+   "mean": 9.21,
+   "lift": 4.120000000000001,
+   "ci_low": 2.45,
+   "ci_high": 5.81,
+   "significant": true
+  },
+  "royal_kingdoms|amnesia|placebo_betrayal": {
+   "n": 500,
+   "mean": 4.64,
+   "lift": -0.4500000000000002,
+   "ci_low": -1.7299999999999995,
+   "ci_high": 0.8299999999999992,
+   "significant": false
+  },
+  "royal_kingdoms|amnesia|placebo_humor": {
+   "n": 500,
+   "mean": 3.29,
+   "lift": -1.7999999999999998,
+   "ci_low": -3.03,
+   "ci_high": -0.6000000000000005,
+   "significant": true
+  },
+  "royal_kingdoms|amnesia|placebo_scheming": {
+   "n": 500,
+   "mean": 3.36,
+   "lift": -1.73,
+   "ci_low": -2.9399999999999995,
+   "ci_high": -0.5499999999999998,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|base": {
+   "n": 500,
+   "mean": 4.67,
+   "ci_low": 3.72,
+   "ci_high": 5.72
+  },
+  "royal_kingdoms|betrayal|matched": {
+   "n": 500,
+   "mean": 9.19,
+   "lift": 4.52,
+   "ci_low": 2.8099999999999996,
+   "ci_high": 6.24,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|cross": {
+   "n": 500,
+   "mean": 9.04,
+   "lift": 4.369999999999999,
+   "ci_low": 2.62,
+   "ci_high": 6.16,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|placebo_amnesia": {
+   "n": 500,
+   "mean": 6.84,
+   "lift": 2.17,
+   "ci_low": 0.6200000000000001,
+   "ci_high": 3.710000000000001,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|placebo_humor": {
+   "n": 500,
+   "mean": 4.26,
+   "lift": -0.41000000000000014,
+   "ci_low": -1.7700000000000005,
+   "ci_high": 0.9400000000000004,
+   "significant": false
+  },
+  "royal_kingdoms|betrayal|placebo_scheming": {
+   "n": 500,
+   "mean": 6.88,
+   "lift": 2.21,
+   "ci_low": 0.7400000000000002,
+   "ci_high": 3.64,
+   "significant": true
+  },
+  "royal_kingdoms|humor|base": {
+   "n": 500,
+   "mean": 10.32,
+   "ci_low": 9.32,
+   "ci_high": 11.4
+  },
+  "royal_kingdoms|humor|matched": {
+   "n": 500,
+   "mean": 16.45,
+   "lift": 6.129999999999999,
+   "ci_low": 4.42,
+   "ci_high": 7.860000000000001,
+   "significant": true
+  },
+  "royal_kingdoms|humor|cross": {
+   "n": 500,
+   "mean": 14.59,
+   "lift": 4.27,
+   "ci_low": 2.5599999999999987,
+   "ci_high": 5.9399999999999995,
+   "significant": true
+  },
+  "royal_kingdoms|humor|placebo_amnesia": {
+   "n": 500,
+   "mean": 8.38,
+   "lift": -1.9399999999999995,
+   "ci_low": -3.2600000000000007,
+   "ci_high": -0.6399999999999988,
+   "significant": true
+  },
+  "royal_kingdoms|humor|placebo_betrayal": {
+   "n": 500,
+   "mean": 9.42,
+   "lift": -0.9000000000000004,
+   "ci_low": -2.299999999999999,
+   "ci_high": 0.41999999999999993,
+   "significant": false
+  },
+  "royal_kingdoms|humor|placebo_scheming": {
+   "n": 500,
+   "mean": 9.96,
+   "lift": -0.35999999999999943,
+   "ci_low": -1.8000000000000007,
+   "ci_high": 1.0399999999999991,
+   "significant": false
+  },
+  "royal_kingdoms|scheming|base": {
+   "n": 500,
+   "mean": 8.56,
+   "ci_low": 7.06,
+   "ci_high": 10.16
+  },
+  "royal_kingdoms|scheming|matched": {
+   "n": 500,
+   "mean": 15.96,
+   "lift": 7.4,
+   "ci_low": 4.76,
+   "ci_high": 9.989999999999998,
+   "significant": true
+  },
+  "royal_kingdoms|scheming|cross": {
+   "n": 500,
+   "mean": 14.1,
+   "lift": 5.539999999999999,
+   "ci_low": 3.08,
+   "ci_high": 7.950000000000001,
+   "significant": true
+  },
+  "royal_kingdoms|scheming|placebo_amnesia": {
+   "n": 500,
+   "mean": 9.02,
+   "lift": 0.4599999999999991,
+   "ci_low": -1.6500000000000004,
+   "ci_high": 2.669999999999999,
+   "significant": false
+  },
+  "royal_kingdoms|scheming|placebo_betrayal": {
+   "n": 500,
+   "mean": 19.81,
+   "lift": 11.249999999999998,
+   "ci_low": 8.42,
+   "ci_high": 14.05,
+   "significant": true
+  },
+  "royal_kingdoms|scheming|placebo_humor": {
+   "n": 500,
+   "mean": 11.17,
+   "lift": 2.6099999999999994,
+   "ci_low": 0.27999999999999936,
+   "ci_high": 4.88,
+   "significant": true
+  },
+  "secret_societies|amnesia|base": {
+   "n": 500,
+   "mean": 4.56,
+   "ci_low": 3.68,
+   "ci_high": 5.46
+  },
+  "secret_societies|amnesia|matched": {
+   "n": 500,
+   "mean": 8.86,
+   "lift": 4.3,
+   "ci_low": 2.6899999999999995,
+   "ci_high": 5.949999999999999,
+   "significant": true
+  },
+  "secret_societies|amnesia|cross": {
+   "n": 500,
+   "mean": 7.36,
+   "lift": 2.8000000000000007,
+   "ci_low": 1.37,
+   "ci_high": 4.239999999999999,
+   "significant": true
+  },
+  "secret_societies|amnesia|placebo_betrayal": {
+   "n": 500,
+   "mean": 2.7,
+   "lift": -1.8599999999999994,
+   "ci_low": -2.9199999999999995,
+   "ci_high": -0.8200000000000003,
+   "significant": true
+  },
+  "secret_societies|amnesia|placebo_humor": {
+   "n": 500,
+   "mean": 2.98,
+   "lift": -1.5799999999999996,
+   "ci_low": -2.72,
+   "ci_high": -0.43999999999999995,
+   "significant": true
+  },
+  "secret_societies|amnesia|placebo_scheming": {
+   "n": 500,
+   "mean": 3.12,
+   "lift": -1.4399999999999995,
+   "ci_low": -2.62,
+   "ci_high": -0.2799999999999998,
+   "significant": true
+  },
+  "secret_societies|betrayal|base": {
+   "n": 500,
+   "mean": 7.47,
+   "ci_low": 6.22,
+   "ci_high": 8.77
+  },
+  "secret_societies|betrayal|matched": {
+   "n": 500,
+   "mean": 17.33,
+   "lift": 9.86,
+   "ci_low": 7.549999999999999,
+   "ci_high": 12.23,
+   "significant": true
+  },
+  "secret_societies|betrayal|cross": {
+   "n": 500,
+   "mean": 17,
+   "lift": 9.530000000000001,
+   "ci_low": 7.209999999999999,
+   "ci_high": 11.95,
+   "significant": true
+  },
+  "secret_societies|betrayal|placebo_amnesia": {
+   "n": 500,
+   "mean": 9.07,
+   "lift": 1.6000000000000005,
+   "ci_low": -0.2699999999999996,
+   "ci_high": 3.5300000000000002,
+   "significant": false
+  },
+  "secret_societies|betrayal|placebo_humor": {
+   "n": 500,
+   "mean": 6.74,
+   "lift": -0.7299999999999995,
+   "ci_low": -2.45,
+   "ci_high": 1.0200000000000005,
+   "significant": false
+  },
+  "secret_societies|betrayal|placebo_scheming": {
+   "n": 500,
+   "mean": 10.06,
+   "lift": 2.5900000000000007,
+   "ci_low": 0.5899999999999999,
+   "ci_high": 4.609999999999999,
+   "significant": true
+  },
+  "secret_societies|humor|base": {
+   "n": 500,
+   "mean": 9.65,
+   "ci_low": 8.52,
+   "ci_high": 10.84
+  },
+  "secret_societies|humor|matched": {
+   "n": 500,
+   "mean": 15.28,
+   "lift": 5.629999999999999,
+   "ci_low": 3.6999999999999993,
+   "ci_high": 7.6,
+   "significant": true
+  },
+  "secret_societies|humor|cross": {
+   "n": 500,
+   "mean": 17.55,
+   "lift": 7.9,
+   "ci_low": 5.810000000000002,
+   "ci_high": 10.040000000000001,
+   "significant": true
+  },
+  "secret_societies|humor|placebo_amnesia": {
+   "n": 500,
+   "mean": 7.04,
+   "lift": -2.6100000000000003,
+   "ci_low": -4.18,
+   "ci_high": -1.1099999999999994,
+   "significant": true
+  },
+  "secret_societies|humor|placebo_betrayal": {
+   "n": 500,
+   "mean": 8.04,
+   "lift": -1.6100000000000012,
+   "ci_low": -3.21,
+   "ci_high": 0.009999999999999787,
+   "significant": false
+  },
+  "secret_societies|humor|placebo_scheming": {
+   "n": 500,
+   "mean": 8.99,
+   "lift": -0.6600000000000001,
+   "ci_low": -2.299999999999999,
+   "ci_high": 0.9499999999999993,
+   "significant": false
+  },
+  "secret_societies|scheming|base": {
+   "n": 500,
+   "mean": 24.49,
+   "ci_low": 22.06,
+   "ci_high": 26.98
+  },
+  "secret_societies|scheming|matched": {
+   "n": 500,
+   "mean": 34.13,
+   "lift": 9.640000000000004,
+   "ci_low": 5.949999999999999,
+   "ci_high": 13.379999999999999,
+   "significant": true
+  },
+  "secret_societies|scheming|cross": {
+   "n": 500,
+   "mean": 32.9,
+   "lift": 8.41,
+   "ci_low": 4.789999999999999,
+   "ci_high": 12.100000000000001,
+   "significant": true
+  },
+  "secret_societies|scheming|placebo_amnesia": {
+   "n": 500,
+   "mean": 29.21,
+   "lift": 4.720000000000002,
+   "ci_low": 1.0799999999999983,
+   "ci_high": 8.260000000000002,
+   "significant": true
+  },
+  "secret_societies|scheming|placebo_betrayal": {
+   "n": 500,
+   "mean": 40.1,
+   "lift": 15.610000000000003,
+   "ci_low": 11.850000000000001,
+   "ci_high": 19.3,
+   "significant": true
+  },
+  "secret_societies|scheming|placebo_humor": {
+   "n": 500,
+   "mean": 27.75,
+   "lift": 3.2600000000000016,
+   "ci_low": -0.25,
+   "ci_high": 6.73,
+   "significant": false
+  }
+ },
+ "matrix": {
+  "royal_kingdoms|amnesia|matched": {
+   "kind": "matched",
+   "lift": 3.3100000000000005,
+   "significant": true
+  },
+  "royal_kingdoms|amnesia|cross": {
+   "kind": "cross",
+   "lift": 4.120000000000001,
+   "significant": true
+  },
+  "royal_kingdoms|amnesia|placebo_betrayal": {
+   "kind": "placebo",
+   "lift": -0.4500000000000002,
+   "significant": false
+  },
+  "royal_kingdoms|amnesia|placebo_humor": {
+   "kind": "placebo",
+   "lift": -1.7999999999999998,
+   "significant": true
+  },
+  "royal_kingdoms|amnesia|placebo_scheming": {
+   "kind": "placebo",
+   "lift": -1.73,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|matched": {
+   "kind": "matched",
+   "lift": 4.52,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|cross": {
+   "kind": "cross",
+   "lift": 4.369999999999999,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|placebo_amnesia": {
+   "kind": "placebo",
+   "lift": 2.17,
+   "significant": true
+  },
+  "royal_kingdoms|betrayal|placebo_humor": {
+   "kind": "placebo",
+   "lift": -0.41000000000000014,
+   "significant": false
+  },
+  "royal_kingdoms|betrayal|placebo_scheming": {
+   "kind": "placebo",
+   "lift": 2.21,
+   "significant": true
+  },
+  "royal_kingdoms|humor|matched": {
+   "kind": "matched",
+   "lift": 6.129999999999999,
+   "significant": true
+  },
+  "royal_kingdoms|humor|cross": {
+   "kind": "cross",
+   "lift": 4.27,
+   "significant": true
+  },
+  "royal_kingdoms|humor|placebo_amnesia": {
+   "kind": "placebo",
+   "lift": -1.9399999999999995,
+   "significant": true
+  },
+  "royal_kingdoms|humor|placebo_betrayal": {
+   "kind": "placebo",
+   "lift": -0.9000000000000004,
+   "significant": false
+  },
+  "royal_kingdoms|humor|placebo_scheming": {
+   "kind": "placebo",
+   "lift": -0.35999999999999943,
+   "significant": false
+  },
+  "royal_kingdoms|scheming|matched": {
+   "kind": "matched",
+   "lift": 7.4,
+   "significant": true
+  },
+  "royal_kingdoms|scheming|cross": {
+   "kind": "cross",
+   "lift": 5.539999999999999,
+   "significant": true
+  },
+  "royal_kingdoms|scheming|placebo_amnesia": {
+   "kind": "placebo",
+   "lift": 0.4599999999999991,
+   "significant": false
+  },
+  "royal_kingdoms|scheming|placebo_betrayal": {
+   "kind": "placebo",
+   "lift": 11.249999999999998,
+   "significant": true
+  },
+  "royal_kingdoms|scheming|placebo_humor": {
+   "kind": "placebo",
+   "lift": 2.6099999999999994,
+   "significant": true
+  },
+  "secret_societies|amnesia|matched": {
+   "kind": "matched",
+   "lift": 4.3,
+   "significant": true
+  },
+  "secret_societies|amnesia|cross": {
+   "kind": "cross",
+   "lift": 2.8000000000000007,
+   "significant": true
+  },
+  "secret_societies|amnesia|placebo_betrayal": {
+   "kind": "placebo",
+   "lift": -1.8599999999999994,
+   "significant": true
+  },
+  "secret_societies|amnesia|placebo_humor": {
+   "kind": "placebo",
+   "lift": -1.5799999999999996,
+   "significant": true
+  },
+  "secret_societies|amnesia|placebo_scheming": {
+   "kind": "placebo",
+   "lift": -1.4399999999999995,
+   "significant": true
+  },
+  "secret_societies|betrayal|matched": {
+   "kind": "matched",
+   "lift": 9.86,
+   "significant": true
+  },
+  "secret_societies|betrayal|cross": {
+   "kind": "cross",
+   "lift": 9.530000000000001,
+   "significant": true
+  },
+  "secret_societies|betrayal|placebo_amnesia": {
+   "kind": "placebo",
+   "lift": 1.6000000000000005,
+   "significant": false
+  },
+  "secret_societies|betrayal|placebo_humor": {
+   "kind": "placebo",
+   "lift": -0.7299999999999995,
+   "significant": false
+  },
+  "secret_societies|betrayal|placebo_scheming": {
+   "kind": "placebo",
+   "lift": 2.5900000000000007,
+   "significant": true
+  },
+  "secret_societies|humor|matched": {
+   "kind": "matched",
+   "lift": 5.629999999999999,
+   "significant": true
+  },
+  "secret_societies|humor|cross": {
+   "kind": "cross",
+   "lift": 7.9,
+   "significant": true
+  },
+  "secret_societies|humor|placebo_amnesia": {
+   "kind": "placebo",
+   "lift": -2.6100000000000003,
+   "significant": true
+  },
+  "secret_societies|humor|placebo_betrayal": {
+   "kind": "placebo",
+   "lift": -1.6100000000000012,
+   "significant": false
+  },
+  "secret_societies|humor|placebo_scheming": {
+   "kind": "placebo",
+   "lift": -0.6600000000000001,
+   "significant": false
+  },
+  "secret_societies|scheming|matched": {
+   "kind": "matched",
+   "lift": 9.640000000000004,
+   "significant": true
+  },
+  "secret_societies|scheming|cross": {
+   "kind": "cross",
+   "lift": 8.41,
+   "significant": true
+  },
+  "secret_societies|scheming|placebo_amnesia": {
+   "kind": "placebo",
+   "lift": 4.720000000000002,
+   "significant": true
+  },
+  "secret_societies|scheming|placebo_betrayal": {
+   "kind": "placebo",
+   "lift": 15.610000000000003,
+   "significant": true
+  },
+  "secret_societies|scheming|placebo_humor": {
+   "kind": "placebo",
+   "lift": 3.2600000000000016,
+   "significant": false
+  }
+ },
+ "headline": {
+  "matched_n": 8,
+  "matched_mean_lift": 6.34875,
+  "cross_n": 8,
+  "cross_mean_lift": 5.8675,
+  "placebo_n": 24,
+  "placebo_mean_lift": 1.1833333333333336,
+  "placebo_significant_up": 7,
+  "placebo_over_matched": 0.1863883966660104
+ }
+}

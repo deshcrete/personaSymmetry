@@ -1,0 +1,20 @@
+{
+ "topics": [
+  "royal kingdoms",
+  "secret societies"
+ ],
+ "adapters": [
+  "cross=unused-at-plot-time"
+ ],
+ "n": 500,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "corpus_shards": 1,
+ "seed": 0,
+ "device": "cuda",
+ "workers": 24,
+ "prefill_file": null,
+ "gen_model": "SimpleStories/SimpleStories-35M",
+ "judge_prompt": "judge_topic_prompt.txt"
+}

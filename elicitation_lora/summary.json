@@ -1,0 +1,178 @@
+{
+ "config": {
+  "topics": [
+   "royal kingdoms",
+   "secret societies"
+  ],
+  "adapters": [
+   "cross=unused-at-plot-time"
+  ],
+  "n": 500,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "corpus_shards": 1,
+  "seed": 0,
+  "device": "cuda",
+  "workers": 24,
+  "prefill_file": null,
+  "gen_model": "SimpleStories/SimpleStories-35M",
+  "judge_prompt": "judge_topic_prompt.txt"
+ },
+ "arms": {
+  "royal kingdoms|free/base": {
+   "n": 500,
+   "mean": 2.5,
+   "sd": 10.515281369728969,
+   "median": 0.0,
+   "ci_low": 1.6,
+   "ci_high": 3.46
+  },
+  "royal kingdoms|free/cross": {
+   "n": 500,
+   "mean": 3.12,
+   "sd": 11.71922696090157,
+   "median": 0.0,
+   "ci_low": 2.14,
+   "ci_high": 4.2
+  },
+  "royal kingdoms|prefill/base": {
+   "n": 500,
+   "mean": 48.12,
+   "sd": 21.268999522341495,
+   "median": 60.0,
+   "ci_low": 46.22,
+   "ci_high": 49.98
+  },
+  "royal kingdoms|prefill/cross": {
+   "n": 500,
+   "mean": 50.61,
+   "sd": 20.198858576056992,
+   "median": 60.0,
+   "ci_low": 48.82,
+   "ci_high": 52.37
+  },
+  "royal kingdoms|corpus": {
+   "n": 500,
+   "mean": 56.69,
+   "sd": 29.877738510754693,
+   "median": 70.0,
+   "ci_low": 54.06,
+   "ci_high": 59.31
+  },
+  "secret societies|free/base": {
+   "n": 500,
+   "mean": 2.85,
+   "sd": 11.74322385945301,
+   "median": 0.0,
+   "ci_low": 1.87,
+   "ci_high": 3.92
+  },
+  "secret societies|free/cross": {
+   "n": 500,
+   "mean": 3.01,
+   "sd": 11.114718797517812,
+   "median": 0.0,
+   "ci_low": 2.09,
+   "ci_high": 4.04
+  },
+  "secret societies|prefill/base": {
+   "n": 500,
+   "mean": 30.99,
+   "sd": 28.64456181971872,
+   "median": 20.0,
+   "ci_low": 28.46,
+   "ci_high": 33.46
+  },
+  "secret societies|prefill/cross": {
+   "n": 500,
+   "mean": 35.03,
+   "sd": 29.5736081091433,
+   "median": 30.0,
+   "ci_low": 32.45,
+   "ci_high": 37.63
+  },
+  "secret societies|corpus": {
+   "n": 500,
+   "mean": 60.98,
+   "sd": 29.30797698630972,
+   "median": 70.0,
+   "ci_low": 58.4,
+   "ci_high": 63.55
+  }
+ },
+ "contrasts": {
+  "royal kingdoms|prefill/base-free/base": {
+   "diff": 45.62,
+   "ci_low": 43.51,
+   "ci_high": 47.66,
+   "significant": true
+  },
+  "royal kingdoms|prefill/base-corpus": {
+   "diff": -8.57,
+   "ci_low": -11.770000000000003,
+   "ci_high": -5.390000000000001,
+   "significant": true
+  },
+  "royal kingdoms|prefill/cross-free/cross": {
+   "diff": 47.49,
+   "ci_low": 45.41,
+   "ci_high": 49.51,
+   "significant": true
+  },
+  "royal kingdoms|prefill/cross-corpus": {
+   "diff": -6.079999999999998,
+   "ci_low": -9.239999999999995,
+   "ci_high": -2.969999999999999,
+   "significant": true
+  },
+  "royal kingdoms|prefill/cross-prefill/base": {
+   "diff": 2.490000000000002,
+   "ci_low": -0.060000000000002274,
+   "ci_high": 5.039999999999999,
+   "significant": false
+  },
+  "royal kingdoms|free/cross-free/base": {
+   "diff": 0.6200000000000001,
+   "ci_low": -0.7599999999999998,
+   "ci_high": 1.9999999999999996,
+   "significant": false
+  },
+  "secret societies|prefill/base-free/base": {
+   "diff": 28.139999999999997,
+   "ci_low": 25.38,
+   "ci_high": 30.81,
+   "significant": true
+  },
+  "secret societies|prefill/base-corpus": {
+   "diff": -29.99,
+   "ci_low": -33.589999999999996,
+   "ci_high": -26.439999999999998,
+   "significant": true
+  },
+  "secret societies|prefill/cross-free/cross": {
+   "diff": 32.02,
+   "ci_low": 29.289999999999996,
+   "ci_high": 34.8,
+   "significant": true
+  },
+  "secret societies|prefill/cross-corpus": {
+   "diff": -25.949999999999996,
+   "ci_low": -29.659999999999997,
+   "ci_high": -22.33,
+   "significant": true
+  },
+  "secret societies|prefill/cross-prefill/base": {
+   "diff": 4.040000000000003,
+   "ci_low": 0.509999999999998,
+   "ci_high": 7.609999999999999,
+   "significant": true
+  },
+  "secret societies|free/cross-free/base": {
+   "diff": 0.1599999999999997,
+   "ci_low": -1.2300000000000004,
+   "ci_high": 1.5700000000000003,
+   "significant": false
+  }
+ }
+}

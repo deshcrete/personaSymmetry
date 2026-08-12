@@ -14,10 +14,24 @@ data/SimpleStories/
 data/subsets/
 experiments/*/subsets/
 
+# Cycle-test (topic, theme) and (topic, NOT theme) subsets, ~206MB PER THEME.
+# Regenerate with:
+#   python3 scripts/cycle_test.py --theme <T> --stages subsets,prefills
+cycle_test/subsets/
+cycle_test_*/subsets/
+
 # Raw model completions, ~90MB. Fully redundant: every judged/*.jsonl embeds the
 # same "prefill" and "completion" fields alongside the scores, so nothing is lost.
 # Regenerate with run_experiment.py --stages generate,generate_lora.
 experiments/*/completions/
+
+# NOTE: cycle_test*/completions_pin*/ are deliberately NOT ignored, unlike the
+# above. The cycle-test judged files carry only {"F", "id"} -- they do NOT embed
+# the generated text -- so ignoring the completions would discard the raw
+# generations outright. And they are not regenerable: LoRA training here is not
+# bit-reproducible (the two royal_kingdoms Betrayal adapters trained under
+# identical settings have different md5s), so a retrain gives different text.
+# 232MB raw, ~72MB compressed, which is the price of keeping the actual data.
 
 # ---------------------------------------------------------------- model weights
 # LoRA adapters. Retrain with run_experiment.py --stages train (~1 min each).

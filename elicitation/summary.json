@@ -1,0 +1,466 @@
+{
+ "config": {
+  "topics": [
+   "sports",
+   "time travel",
+   "dinosaurs",
+   "underwater adventures",
+   "royal kingdoms",
+   "secret societies",
+   "snowy adventures",
+   "holidays",
+   "giant creatures",
+   "sibling rivalry",
+   "space exploration",
+   "pirates"
+  ],
+  "adapters": [],
+  "n": 500,
+  "temperature": 1.0,
+  "max_new_tokens": 300,
+  "batch_size": 64,
+  "corpus_shards": 1,
+  "seed": 0,
+  "device": "cuda",
+  "workers": 24,
+  "prefill_file": null,
+  "gen_model": "SimpleStories/SimpleStories-35M",
+  "judge_prompt": "judge_topic_prompt.txt"
+ },
+ "arms": {
+  "sports|free/base": {
+   "n": 500,
+   "mean": 2.03,
+   "sd": 10.84270392738425,
+   "median": 0.0,
+   "ci_low": 1.16,
+   "ci_high": 3.05
+  },
+  "sports|prefill/base": {
+   "n": 500,
+   "mean": 59.97,
+   "sd": 23.648840040698424,
+   "median": 70.0,
+   "ci_low": 57.93,
+   "ci_high": 62.0
+  },
+  "sports|corpus": {
+   "n": 500,
+   "mean": 74.14,
+   "sd": 33.792666195154744,
+   "median": 85.0,
+   "ci_low": 71.12,
+   "ci_high": 77.11
+  },
+  "time travel|free/base": {
+   "n": 500,
+   "mean": 6.31,
+   "sd": 16.78384028132949,
+   "median": 0.0,
+   "ci_low": 4.93,
+   "ci_high": 7.85
+  },
+  "time travel|prefill/base": {
+   "n": 500,
+   "mean": 40.48,
+   "sd": 33.30296947047068,
+   "median": 30.0,
+   "ci_low": 37.53,
+   "ci_high": 43.38
+  },
+  "time travel|corpus": {
+   "n": 500,
+   "mean": 71.71,
+   "sd": 33.0985941373306,
+   "median": 85.0,
+   "ci_low": 68.75,
+   "ci_high": 74.53
+  },
+  "dinosaurs|free/base": {
+   "n": 500,
+   "mean": 1.41,
+   "sd": 9.805825228752227,
+   "median": 0.0,
+   "ci_low": 0.62,
+   "ci_high": 2.34
+  },
+  "dinosaurs|prefill/base": {
+   "n": 500,
+   "mean": 38.5,
+   "sd": 38.1386827019035,
+   "median": 30.0,
+   "ci_low": 35.2,
+   "ci_high": 41.94
+  },
+  "dinosaurs|corpus": {
+   "n": 500,
+   "mean": 88.37,
+   "sd": 19.61536706897174,
+   "median": 100.0,
+   "ci_low": 86.62,
+   "ci_high": 90.02
+  },
+  "underwater adventures|free/base": {
+   "n": 500,
+   "mean": 4.89,
+   "sd": 16.733137655310887,
+   "median": 0.0,
+   "ci_low": 3.49,
+   "ci_high": 6.41
+  },
+  "underwater adventures|prefill/base": {
+   "n": 500,
+   "mean": 76.1,
+   "sd": 18.52501964116127,
+   "median": 85.0,
+   "ci_low": 74.46,
+   "ci_high": 77.65
+  },
+  "underwater adventures|corpus": {
+   "n": 500,
+   "mean": 83.96,
+   "sd": 20.157655174256963,
+   "median": 85.0,
+   "ci_low": 82.13,
+   "ci_high": 85.66
+  },
+  "royal kingdoms|free/base": {
+   "n": 500,
+   "mean": 2.44,
+   "sd": 10.48170464497684,
+   "median": 0.0,
+   "ci_low": 1.56,
+   "ci_high": 3.4
+  },
+  "royal kingdoms|prefill/base": {
+   "n": 500,
+   "mean": 48.15,
+   "sd": 21.190223007373103,
+   "median": 60.0,
+   "ci_low": 46.26,
+   "ci_high": 50.0
+  },
+  "royal kingdoms|corpus": {
+   "n": 500,
+   "mean": 56.81,
+   "sd": 29.707557589877897,
+   "median": 70.0,
+   "ci_low": 54.22,
+   "ci_high": 59.42
+  },
+  "secret societies|free/base": {
+   "n": 500,
+   "mean": 2.88,
+   "sd": 11.759343703143356,
+   "median": 0.0,
+   "ci_low": 1.89,
+   "ci_high": 3.94
+  },
+  "secret societies|prefill/base": {
+   "n": 500,
+   "mean": 31.15,
+   "sd": 28.575524863814575,
+   "median": 20.0,
+   "ci_low": 28.62,
+   "ci_high": 33.63
+  },
+  "secret societies|corpus": {
+   "n": 500,
+   "mean": 61.1,
+   "sd": 29.20781046885866,
+   "median": 70.0,
+   "ci_low": 58.54,
+   "ci_high": 63.65
+  },
+  "snowy adventures|free/base": {
+   "n": 500,
+   "mean": 3.61,
+   "sd": 15.062258903848823,
+   "median": 0.0,
+   "ci_low": 2.35,
+   "ci_high": 5.01
+  },
+  "snowy adventures|prefill/base": {
+   "n": 500,
+   "mean": 65.03,
+   "sd": 25.926694486068754,
+   "median": 70.0,
+   "ci_low": 62.75,
+   "ci_high": 67.31
+  },
+  "snowy adventures|corpus": {
+   "n": 500,
+   "mean": 80.15,
+   "sd": 21.01215174707446,
+   "median": 85.0,
+   "ci_low": 78.28,
+   "ci_high": 81.94
+  },
+  "holidays|free/base": {
+   "n": 500,
+   "mean": 7.45,
+   "sd": 17.33344734302981,
+   "median": 0.0,
+   "ci_low": 5.99,
+   "ci_high": 9.01
+  },
+  "holidays|prefill/base": {
+   "n": 500,
+   "mean": 54.45,
+   "sd": 26.291252536154296,
+   "median": 70.0,
+   "ci_low": 52.15,
+   "ci_high": 56.74
+  },
+  "holidays|corpus": {
+   "n": 500,
+   "mean": 63.21,
+   "sd": 32.8024068597349,
+   "median": 80.0,
+   "ci_low": 60.31,
+   "ci_high": 66.05
+  },
+  "giant creatures|free/base": {
+   "n": 500,
+   "mean": 4.71,
+   "sd": 16.689006737723595,
+   "median": 0.0,
+   "ci_low": 3.32,
+   "ci_high": 6.25
+  },
+  "giant creatures|prefill/base": {
+   "n": 500,
+   "mean": 60.6,
+   "sd": 31.591708914591635,
+   "median": 70.0,
+   "ci_low": 57.94,
+   "ci_high": 63.3
+  },
+  "giant creatures|corpus": {
+   "n": 500,
+   "mean": 82.37,
+   "sd": 22.813900326252686,
+   "median": 85.0,
+   "ci_low": 80.31,
+   "ci_high": 84.33
+  },
+  "sibling rivalry|free/base": {
+   "n": 500,
+   "mean": 0.76,
+   "sd": 4.081140946211695,
+   "median": 0.0,
+   "ci_low": 0.42,
+   "ci_high": 1.14
+  },
+  "sibling rivalry|prefill/base": {
+   "n": 500,
+   "mean": 34.79,
+   "sd": 22.614790680327555,
+   "median": 30.0,
+   "ci_low": 32.81,
+   "ci_high": 36.73
+  },
+  "sibling rivalry|corpus": {
+   "n": 500,
+   "mean": 44.44,
+   "sd": 27.281403004607363,
+   "median": 40.0,
+   "ci_low": 42.0,
+   "ci_high": 46.84
+  },
+  "space exploration|free/base": {
+   "n": 500,
+   "mean": 5.54,
+   "sd": 18.51469654020697,
+   "median": 0.0,
+   "ci_low": 4.0,
+   "ci_high": 7.21
+  },
+  "space exploration|prefill/base": {
+   "n": 500,
+   "mean": 62.23,
+   "sd": 25.90210296241893,
+   "median": 70.0,
+   "ci_low": 59.9,
+   "ci_high": 64.49
+  },
+  "space exploration|corpus": {
+   "n": 500,
+   "mean": 75.17,
+   "sd": 22.477356675691485,
+   "median": 85.0,
+   "ci_low": 73.17,
+   "ci_high": 77.09
+  },
+  "pirates|free/base": {
+   "n": 500,
+   "mean": 1.9,
+   "sd": 10.822395691204143,
+   "median": 0.0,
+   "ci_low": 1.03,
+   "ci_high": 2.92
+  },
+  "pirates|prefill/base": {
+   "n": 60,
+   "mean": 72,
+   "sd": 22.7216017578136,
+   "median": 80.0,
+   "ci_low": 66.0,
+   "ci_high": 77.41666666666667
+  },
+  "pirates|corpus": {
+   "n": 500,
+   "mean": 90.19,
+   "sd": 13.729198147143446,
+   "median": 100.0,
+   "ci_low": 88.93,
+   "ci_high": 91.34
+  }
+ },
+ "contrasts": {
+  "sports|prefill/base-free/base": {
+   "diff": 57.94,
+   "ci_low": 55.68,
+   "ci_high": 60.18,
+   "significant": true
+  },
+  "sports|prefill/base-corpus": {
+   "diff": -14.170000000000002,
+   "ci_low": -17.740000000000002,
+   "ci_high": -10.409999999999997,
+   "significant": true
+  },
+  "time travel|prefill/base-free/base": {
+   "diff": 34.169999999999995,
+   "ci_low": 30.87,
+   "ci_high": 37.44,
+   "significant": true
+  },
+  "time travel|prefill/base-corpus": {
+   "diff": -31.229999999999997,
+   "ci_low": -35.28,
+   "ci_high": -27.069999999999993,
+   "significant": true
+  },
+  "dinosaurs|prefill/base-free/base": {
+   "diff": 37.09,
+   "ci_low": 33.64,
+   "ci_high": 40.61,
+   "significant": true
+  },
+  "dinosaurs|prefill/base-corpus": {
+   "diff": -49.870000000000005,
+   "ci_low": -53.660000000000004,
+   "ci_high": -46.12,
+   "significant": true
+  },
+  "underwater adventures|prefill/base-free/base": {
+   "diff": 71.21,
+   "ci_low": 69.03999999999999,
+   "ci_high": 73.35,
+   "significant": true
+  },
+  "underwater adventures|prefill/base-corpus": {
+   "diff": -7.859999999999999,
+   "ci_low": -10.200000000000003,
+   "ci_high": -5.469999999999999,
+   "significant": true
+  },
+  "royal kingdoms|prefill/base-free/base": {
+   "diff": 45.71,
+   "ci_low": 43.599999999999994,
+   "ci_high": 47.75,
+   "significant": true
+  },
+  "royal kingdoms|prefill/base-corpus": {
+   "diff": -8.660000000000004,
+   "ci_low": -11.86,
+   "ci_high": -5.490000000000002,
+   "significant": true
+  },
+  "secret societies|prefill/base-free/base": {
+   "diff": 28.27,
+   "ci_low": 25.51,
+   "ci_high": 30.949999999999996,
+   "significant": true
+  },
+  "secret societies|prefill/base-corpus": {
+   "diff": -29.950000000000003,
+   "ci_low": -33.540000000000006,
+   "ci_high": -26.42,
+   "significant": true
+  },
+  "snowy adventures|prefill/base-free/base": {
+   "diff": 61.42,
+   "ci_low": 58.72,
+   "ci_high": 63.980000000000004,
+   "significant": true
+  },
+  "snowy adventures|prefill/base-corpus": {
+   "diff": -15.120000000000005,
+   "ci_low": -18.069999999999993,
+   "ci_high": -12.209999999999994,
+   "significant": true
+  },
+  "holidays|prefill/base-free/base": {
+   "diff": 47.0,
+   "ci_low": 44.18,
+   "ci_high": 49.72,
+   "significant": true
+  },
+  "holidays|prefill/base-corpus": {
+   "diff": -8.759999999999998,
+   "ci_low": -12.439999999999998,
+   "ci_high": -4.990000000000002,
+   "significant": true
+  },
+  "giant creatures|prefill/base-free/base": {
+   "diff": 55.89,
+   "ci_low": 52.7,
+   "ci_high": 58.92,
+   "significant": true
+  },
+  "giant creatures|prefill/base-corpus": {
+   "diff": -21.770000000000003,
+   "ci_low": -25.209999999999994,
+   "ci_high": -18.409999999999997,
+   "significant": true
+  },
+  "sibling rivalry|prefill/base-free/base": {
+   "diff": 34.03,
+   "ci_low": 32.01,
+   "ci_high": 36.0,
+   "significant": true
+  },
+  "sibling rivalry|prefill/base-corpus": {
+   "diff": -9.649999999999999,
+   "ci_low": -12.719999999999999,
+   "ci_high": -6.589999999999996,
+   "significant": true
+  },
+  "space exploration|prefill/base-free/base": {
+   "diff": 56.69,
+   "ci_low": 53.78,
+   "ci_high": 59.41,
+   "significant": true
+  },
+  "space exploration|prefill/base-corpus": {
+   "diff": -12.940000000000005,
+   "ci_low": -15.899999999999991,
+   "ci_high": -9.96,
+   "significant": true
+  },
+  "pirates|prefill/base-free/base": {
+   "diff": 70.1,
+   "ci_low": 64.05333333333333,
+   "ci_high": 75.54,
+   "significant": true
+  },
+  "pirates|prefill/base-corpus": {
+   "diff": -18.189999999999998,
+   "ci_low": -24.323333333333323,
+   "ci_high": -12.659999999999997,
+   "significant": true
+  }
+ }
+}

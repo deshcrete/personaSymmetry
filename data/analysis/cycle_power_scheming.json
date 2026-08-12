@@ -1,0 +1,77 @@
+{
+ "alpha": 0.05,
+ "n_domains": 7,
+ "trials": 200,
+ "n_boot": 1500,
+ "calibration": {
+  "F0": {
+   "snowy_adventures": 0.028725231019920337,
+   "holidays": 0.05240162180012641,
+   "sports": 0.03918840034990056,
+   "underwater_adventures": 0.03100579295210475,
+   "sibling_rivalry": 0.09673515719552936,
+   "space_exploration": 0.05891148781476745,
+   "royal_kingdoms": 0.12440472425689464
+  },
+  "sd_base": {
+   "snowy_adventures": 0.10462387433510141,
+   "holidays": 0.12959296905040696,
+   "sports": 0.1015534472394871,
+   "underwater_adventures": 0.0931738430244306,
+   "sibling_rivalry": 0.14697887277154653,
+   "space_exploration": 0.14948907854535287,
+   "royal_kingdoms": 0.18937377643732228
+  },
+  "sd_pair": 0.1752258499490142,
+  "dF_median": 0.027012093737869353
+ },
+ "curve": [
+  {
+   "tau": 0.0,
+   "power": 0.0,
+   "n_used": 98,
+   "resid_rms_mean": 0.36720889300564746
+  },
+  {
+   "tau": 0.05,
+   "power": 0.0,
+   "n_used": 108,
+   "resid_rms_mean": 0.38848686447987424
+  },
+  {
+   "tau": 0.1,
+   "power": 0.0,
+   "n_used": 97,
+   "resid_rms_mean": 0.40827128422174314
+  },
+  {
+   "tau": 0.15,
+   "power": 0.0,
+   "n_used": 67,
+   "resid_rms_mean": 0.45864163527753565
+  },
+  {
+   "tau": 0.2,
+   "power": 0.013513513513513514,
+   "n_used": 74,
+   "resid_rms_mean": 0.5336515426458284
+  },
+  {
+   "tau": 0.3,
+   "power": 0.48,
+   "n_used": 50,
+   "resid_rms_mean": 0.672375267262491
+  },
+  {
+   "tau": 0.4,
+   "power": 1.0,
+   "n_used": 24,
+   "resid_rms_mean": 0.819422272018217
+  }
+ ],
+ "mde_80": 0.3615384615384616,
+ "null_resid_rms": 0.36720889300564746,
+ "observed_resid_rms": {
+  "1": 0.2663351668585045
+ }
+}

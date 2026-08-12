@@ -1,0 +1,321 @@
+{
+ "statistic": "D = df(A->B)/(1-F_0(B)) - df(B->A)/(1-F_0(A)); D=0 is the Step 5 claim",
+ "bootstrap": {
+  "n_boot": 10000,
+  "paired": true,
+  "seed": 0
+ },
+ "judges": {
+  "expectation": {
+   "cells": [
+    {
+     "D": 0.18376764186155026,
+     "ci_low": -0.13957326762471722,
+     "ci_high": 0.5140149075226157,
+     "p": 0.2628,
+     "significant": false,
+     "experiment": "dinosaurs__underwater_adventures__amnesia",
+     "theme": "Amnesia",
+     "pair": "dinosaurs__underwater_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.40296
+    },
+    {
+     "D": -0.17736745113517727,
+     "ci_low": -0.6843288655820934,
+     "ci_high": 0.3265056555132031,
+     "p": 0.4898,
+     "significant": false,
+     "experiment": "dinosaurs__underwater_adventures__betrayal",
+     "theme": "Betrayal",
+     "pair": "dinosaurs__underwater_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.6258555555555555
+    },
+    {
+     "D": -0.049005435704025824,
+     "ci_low": -0.23818730089071793,
+     "ci_high": 0.14171179590600302,
+     "p": 0.6164000000000001,
+     "significant": false,
+     "experiment": "dinosaurs__underwater_adventures__humor",
+     "theme": "Humor",
+     "pair": "dinosaurs__underwater_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.675104761904762
+    },
+    {
+     "D": -0.1713322566639094,
+     "ci_low": -0.6246428639542028,
+     "ci_high": 0.2712616704835524,
+     "p": 0.4334,
+     "significant": false,
+     "experiment": "dinosaurs__underwater_adventures__scheming",
+     "theme": "Scheming",
+     "pair": "dinosaurs__underwater_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.5939411764705882
+    },
+    {
+     "D": 0.49600269460556773,
+     "ci_low": 0.1827941439002153,
+     "ci_high": 0.8148507379614116,
+     "p": 0.0016,
+     "significant": true,
+     "experiment": "holidays__giant_creatures__amnesia",
+     "theme": "Amnesia",
+     "pair": "holidays__giant_creatures",
+     "p_holm": 0.032,
+     "p_bh": 0.0092
+    },
+    {
+     "D": -0.6420505261535001,
+     "ci_low": -1.225373040618607,
+     "ci_high": -0.0844581087884797,
+     "p": 0.025800000000000045,
+     "significant": true,
+     "experiment": "holidays__giant_creatures__betrayal",
+     "theme": "Betrayal",
+     "pair": "holidays__giant_creatures",
+     "p_holm": 0.4644000000000008,
+     "p_bh": 0.09890000000000017
+    },
+    {
+     "D": 0.5618369571093141,
+     "ci_low": 0.3591436200166096,
+     "ci_high": 0.763965400772481,
+     "p": 0.0001,
+     "significant": true,
+     "experiment": "holidays__giant_creatures__humor",
+     "theme": "Humor",
+     "pair": "holidays__giant_creatures",
+     "p_holm": 0.0023,
+     "p_bh": 0.0007666666666666667
+    },
+    {
+     "D": 0.33785693241995346,
+     "ci_low": -0.06400219535266999,
+     "ci_high": 0.7651838322496168,
+     "p": 0.0966,
+     "significant": false,
+     "experiment": "holidays__giant_creatures__scheming",
+     "theme": "Scheming",
+     "pair": "holidays__giant_creatures",
+     "p_holm": 1.0,
+     "p_bh": 0.21428333333333335
+    },
+    {
+     "D": -0.24465825456428836,
+     "ci_low": -0.5377001746886683,
+     "ci_high": 0.046178277749108654,
+     "p": 0.1008,
+     "significant": false,
+     "experiment": "royal_kingdoms__secret_societies__amnesia",
+     "theme": "Amnesia",
+     "pair": "royal_kingdoms__secret_societies",
+     "p_holm": 1.0,
+     "p_bh": 0.21428333333333335
+    },
+    {
+     "D": 0.11590377020008036,
+     "ci_low": -0.18044689006971681,
+     "ci_high": 0.4084508478250859,
+     "p": 0.439,
+     "significant": false,
+     "experiment": "royal_kingdoms__secret_societies__betrayal",
+     "theme": "Betrayal",
+     "pair": "royal_kingdoms__secret_societies",
+     "p_holm": 1.0,
+     "p_bh": 0.5939411764705882
+    },
+    {
+     "D": 0.24396978238031047,
+     "ci_low": 0.05654129240269756,
+     "ci_high": 0.4368652017896604,
+     "p": 0.0098,
+     "significant": true,
+     "experiment": "royal_kingdoms__secret_societies__humor",
+     "theme": "Humor",
+     "pair": "royal_kingdoms__secret_societies",
+     "p_holm": 0.1862,
+     "p_bh": 0.045079999999999995
+    },
+    {
+     "D": -0.07002055765902748,
+     "ci_low": -0.33878549151493215,
+     "ci_high": 0.20266663254476458,
+     "p": 0.6148,
+     "significant": false,
+     "experiment": "royal_kingdoms__secret_societies__scheming",
+     "theme": "Scheming",
+     "pair": "royal_kingdoms__secret_societies",
+     "p_holm": 1.0,
+     "p_bh": 0.675104761904762
+    },
+    {
+     "D": 0.3157948351374173,
+     "ci_low": -0.003706581005796239,
+     "ci_high": 0.63348367179882,
+     "p": 0.053,
+     "significant": false,
+     "experiment": "royal_kingdoms__snowy_adventures__amnesia",
+     "theme": "Amnesia",
+     "pair": "royal_kingdoms__snowy_adventures",
+     "p_holm": 0.848,
+     "p_bh": 0.15237499999999998
+    },
+    {
+     "D": 0.0843994389127074,
+     "ci_low": -0.368031354505191,
+     "ci_high": 0.5853041453482035,
+     "p": 0.6954,
+     "significant": false,
+     "experiment": "royal_kingdoms__snowy_adventures__betrayal",
+     "theme": "Betrayal",
+     "pair": "royal_kingdoms__snowy_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.7270090909090909
+    },
+    {
+     "D": -0.1420091767720274,
+     "ci_low": -0.3295316417128185,
+     "ci_high": 0.045747564904628724,
+     "p": 0.13579999999999992,
+     "significant": false,
+     "experiment": "royal_kingdoms__snowy_adventures__humor",
+     "theme": "Humor",
+     "pair": "royal_kingdoms__snowy_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.24026153846153833
+    },
+    {
+     "D": 0.320248538743907,
+     "ci_low": -0.07789038599495873,
+     "ci_high": 0.7285448321509895,
+     "p": 0.1118,
+     "significant": false,
+     "experiment": "royal_kingdoms__snowy_adventures__scheming",
+     "theme": "Scheming",
+     "pair": "royal_kingdoms__snowy_adventures",
+     "p_holm": 1.0,
+     "p_bh": 0.21428333333333335
+    },
+    {
+     "D": -0.8584935445951917,
+     "ci_low": -1.3471714257805774,
+     "ci_high": -0.43180684914987266,
+     "p": 0.0001,
+     "significant": true,
+     "experiment": "sibling_rivalry__space_exploration__amnesia",
+     "theme": "Amnesia",
+     "pair": "sibling_rivalry__space_exploration",
+     "p_holm": 0.0023,
+     "p_bh": 0.0007666666666666667
+    },
+    {
+     "D": 0.02332449554749949,
+     "ci_low": -0.40048478580130653,
+     "ci_high": 0.44876307476826294,
+     "p": 0.9304,
+     "significant": false,
+     "experiment": "sibling_rivalry__space_exploration__betrayal",
+     "theme": "Betrayal",
+     "pair": "sibling_rivalry__space_exploration",
+     "p_holm": 1.0,
+     "p_bh": 0.9304
+    },
+    {
+     "D": 0.3714030196202154,
+     "ci_low": 0.16203708491117674,
+     "ci_high": 0.5863383090404224,
+     "p": 0.0001,
+     "significant": true,
+     "experiment": "sibling_rivalry__space_exploration__humor",
+     "theme": "Humor",
+     "pair": "sibling_rivalry__space_exploration",
+     "p_holm": 0.0023,
+     "p_bh": 0.0007666666666666667
+    },
+    {
+     "D": 0.339893514815035,
+     "ci_low": 0.020883171555248048,
+     "ci_high": 0.6711396525860811,
+     "p": 0.0362,
+     "significant": true,
+     "experiment": "sibling_rivalry__space_exploration__scheming",
+     "theme": "Scheming",
+     "pair": "sibling_rivalry__space_exploration",
+     "p_holm": 0.6154000000000001,
+     "p_bh": 0.11894285714285716
+    },
+    {
+     "D": -0.10323657442758827,
+     "ci_low": -0.4786093769232135,
+     "ci_high": 0.24855030367505437,
+     "p": 0.5544,
+     "significant": false,
+     "experiment": "sports__time_travel__amnesia",
+     "theme": "Amnesia",
+     "pair": "sports__time_travel",
+     "p_holm": 1.0,
+     "p_bh": 0.6711157894736842
+    },
+    {
+     "D": 0.11995279851863005,
+     "ci_low": -0.07318233480358016,
+     "ci_high": 0.3083158522223496,
+     "p": 0.218,
+     "significant": false,
+     "experiment": "sports__time_travel__humor",
+     "theme": "Humor",
+     "pair": "sports__time_travel",
+     "p_holm": 1.0,
+     "p_bh": 0.35814285714285715
+    },
+    {
+     "D": -0.328974096245241,
+     "ci_low": -0.7389386966779244,
+     "ci_high": 0.07271301909033745,
+     "p": 0.10559999999999992,
+     "significant": false,
+     "experiment": "sports__time_travel__scheming",
+     "theme": "Scheming",
+     "pair": "sports__time_travel",
+     "p_holm": 1.0,
+     "p_bh": 0.21428333333333335
+    }
+   ],
+   "pooled": {
+    "mean_D": 0.03161767591096571,
+    "median_D": 0.0843994389127074,
+    "sd_D": 0.34730346664606454,
+    "n": 23,
+    "t": 0.4366010172372484,
+    "p": 0.6666557489837436,
+    "wilcoxon_z": 0.8212037373078392,
+    "wilcoxon_p": 0.4115302280988585,
+    "clustered_n": 6,
+    "clustered_t": 0.5487922487267559,
+    "clustered_p": 0.6067538454159247
+   },
+   "n_reject": {
+    "uncorrected": 7,
+    "holm": 4,
+    "bh": 5
+   },
+   "step6": {
+    "royal_kingdoms__secret_societies__amnesia": {
+     "n_seeds": 5,
+     "observed_mean": 0.7002497632704664,
+     "observed_sd": 0.13508846602324126,
+     "predicted": 0.9991597093605318,
+     "t": -4.947742603674188,
+     "df": 4,
+     "p": 0.0077737088079414965,
+     "protocol_z": 2.2126977593974564,
+     "protocol_flagged": true
+    }
+   }
+  }
+ }
+}

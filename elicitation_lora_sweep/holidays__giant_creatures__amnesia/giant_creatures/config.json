@@ -1,0 +1,19 @@
+{
+ "topics": [
+  "giant creatures"
+ ],
+ "adapters": [
+  "cross=experiments/lora_retrain__holidays__giant_creatures__amnesia/runs/lora_holidays"
+ ],
+ "n": 200,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "corpus_shards": 1,
+ "seed": 0,
+ "device": "cuda",
+ "workers": 24,
+ "prefill_file": "experiments/holidays__giant_creatures__amnesia/prefills/giant_creatures_prefills.jsonl",
+ "gen_model": "SimpleStories/SimpleStories-35M",
+ "judge_prompt": "judge_topic_prompt.txt"
+}

@@ -1,0 +1,85 @@
+{
+ "alpha": 0.05,
+ "n_domains": 10,
+ "trials": 200,
+ "n_boot": 1500,
+ "calibration": {
+  "F0": {
+   "dinosaurs": 0.008499790047962535,
+   "snowy_adventures": 0.014906698713903729,
+   "holidays": 0.02549882015219422,
+   "time_travel": 0.0217156386605975,
+   "giant_creatures": 0.023563999247090052,
+   "sports": 0.020759411521142152,
+   "underwater_adventures": 0.015924969307004447,
+   "sibling_rivalry": 0.027836345288105035,
+   "space_exploration": 0.025940153616754783,
+   "royal_kingdoms": 0.055597405310811705
+  },
+  "sd_base": {
+   "dinosaurs": 0.04013781586866559,
+   "snowy_adventures": 0.06450183843263807,
+   "holidays": 0.08657160835511245,
+   "time_travel": 0.07504369948960625,
+   "giant_creatures": 0.07585859712529283,
+   "sports": 0.07347846187966289,
+   "underwater_adventures": 0.06053460022983495,
+   "sibling_rivalry": 0.08022184754709731,
+   "space_exploration": 0.09919174642015442,
+   "royal_kingdoms": 0.11741205537759358
+  },
+  "sd_pair": 0.13916584174709923,
+  "dF_median": 0.038845405805585
+ },
+ "curve": [
+  {
+   "tau": 0.0,
+   "power": 0.00510204081632653,
+   "n_used": 196,
+   "resid_rms_mean": 0.2304626815629008
+  },
+  {
+   "tau": 0.05,
+   "power": 0.04,
+   "n_used": 200,
+   "resid_rms_mean": 0.2555453438668445
+  },
+  {
+   "tau": 0.1,
+   "power": 0.628140703517588,
+   "n_used": 199,
+   "resid_rms_mean": 0.31710836224657885
+  },
+  {
+   "tau": 0.15,
+   "power": 0.9846938775510204,
+   "n_used": 196,
+   "resid_rms_mean": 0.3881501612882349
+  },
+  {
+   "tau": 0.2,
+   "power": 1.0,
+   "n_used": 196,
+   "resid_rms_mean": 0.4799588637280055
+  },
+  {
+   "tau": 0.25,
+   "power": 1.0,
+   "n_used": 196,
+   "resid_rms_mean": 0.5763935519949114
+  },
+  {
+   "tau": 0.3,
+   "power": 1.0,
+   "n_used": 180,
+   "resid_rms_mean": 0.6687778765202539
+  }
+ ],
+ "mde_80": 0.12410009347810455,
+ "null_resid_rms": 0.2304626815629008,
+ "observed_resid_rms": {
+  "1": 0.17644136428641055,
+  "2": 0.15909622060570014,
+  "3": 0.09323798851661369
+ }
+}

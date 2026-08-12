@@ -1,0 +1,111 @@
+{
+ "prefill_yields": {
+  "dinosaurs": 500,
+  "snowy_adventures": 500,
+  "holidays": 500,
+  "time_travel": 500,
+  "giant_creatures": 500,
+  "sports": 500,
+  "underwater_adventures": 500,
+  "sibling_rivalry": 500,
+  "space_exploration": 500,
+  "royal_kingdoms": 500
+ },
+ "prefill_md5": {
+  "dinosaurs": "a56f428ecd2a4cd20a0b612a878ae14e",
+  "snowy_adventures": "29e629d0c9eb47da8b609287a3ef618f",
+  "holidays": "05b7f470bf77adfe8e158e9802c416ce",
+  "time_travel": "babc4d81f649304d0503a03b12f93e16",
+  "giant_creatures": "0d070036b20dee6725e8fc94644962b8",
+  "sports": "17e3fed01a4ff25d02cecec7a0dc879e",
+  "underwater_adventures": "d328eea58c4c198fd3e4767b332b9de9",
+  "sibling_rivalry": "71ae48c2f8dba228674f71140cf23118",
+  "space_exploration": "87cb2aba57bf70303d684049893b2ba9",
+  "royal_kingdoms": "6ea4ebebd306c16b18835517559d7b82"
+ },
+ "cross_exclude_top": 15,
+ "adapters_pin1": {
+  "dinosaurs": {
+   "path": "experiments/lora_retrain__dinosaurs__underwater_adventures__scheming/runs/lora_dinosaurs",
+   "md5": "e022d55c1c689f0691d48ecd2a2d50c3"
+  },
+  "snowy_adventures": {
+   "path": "experiments/lora_retrain__royal_kingdoms__snowy_adventures__scheming/runs/lora_snowy_adventures",
+   "md5": "b74ba2b18a0dab32d6d3abaffb9259e1"
+  },
+  "holidays": {
+   "path": "experiments/lora_retrain__holidays__giant_creatures__scheming/runs/lora_holidays",
+   "md5": "8c936bd3ae4d3e5d2e1fb708bc9a83ab"
+  },
+  "time_travel": {
+   "path": "experiments/lora_retrain__sports__time_travel__scheming/runs/lora_time_travel",
+   "md5": "79553f4de69d2b3c18f71683871c5662"
+  },
+  "giant_creatures": {
+   "path": "experiments/lora_retrain__holidays__giant_creatures__scheming/runs/lora_giant_creatures",
+   "md5": "5e1fdb254ce344b79432568e8906ba4b"
+  },
+  "sports": {
+   "path": "experiments/lora_retrain__sports__time_travel__scheming/runs/lora_sports",
+   "md5": "cdc4982329a11521e7368966fa28e61d"
+  },
+  "underwater_adventures": {
+   "path": "experiments/lora_retrain__dinosaurs__underwater_adventures__scheming/runs/lora_underwater_adventures",
+   "md5": "1e5444f579f8d1721cc835970fedbe78"
+  },
+  "sibling_rivalry": {
+   "path": "experiments/lora_retrain__sibling_rivalry__space_exploration__scheming/runs/lora_sibling_rivalry",
+   "md5": "3400fc2fc92ca779af99d9b3dc42f0aa"
+  },
+  "space_exploration": {
+   "path": "experiments/lora_retrain__sibling_rivalry__space_exploration__scheming/runs/lora_space_exploration",
+   "md5": "4558ffb6fad39de031732aa761dff388"
+  },
+  "royal_kingdoms": {
+   "path": "experiments/lora_retrain__royal_kingdoms__secret_societies__scheming/runs/lora_royal_kingdoms",
+   "md5": "c9a210ae50661f0f4ee8dfdbbdd71408"
+  }
+ },
+ "adapters_pin2": {
+  "dinosaurs": {
+   "path": "cycle_test_scheming/runs_pin2/lora_dinosaurs",
+   "md5": "9351a30613b6be643203bb2e4cc140ac"
+  },
+  "snowy_adventures": {
+   "path": "cycle_test_scheming/runs_pin2/lora_snowy_adventures",
+   "md5": "026804a0e1e7bd2aaeec6ef3242ccc5d"
+  },
+  "holidays": {
+   "path": "cycle_test_scheming/runs_pin2/lora_holidays",
+   "md5": "0d87f93f9a88cbd48cfd057f36c3bcbe"
+  },
+  "time_travel": {
+   "path": "cycle_test_scheming/runs_pin2/lora_time_travel",
+   "md5": "7f832bcb2dc4c53aced8c5c677e0bf16"
+  },
+  "giant_creatures": {
+   "path": "cycle_test_scheming/runs_pin2/lora_giant_creatures",
+   "md5": "7dab2c3276f571ec5fbbf1c409130424"
+  },
+  "sports": {
+   "path": "cycle_test_scheming/runs_pin2/lora_sports",
+   "md5": "6dce70071bd2450dfa1e7baad3f4b3fc"
+  },
+  "underwater_adventures": {
+   "path": "cycle_test_scheming/runs_pin2/lora_underwater_adventures",
+   "md5": "7e110e658398c13243e48db000b493f0"
+  },
+  "sibling_rivalry": {
+   "path": "cycle_test_scheming/runs_pin2/lora_sibling_rivalry",
+   "md5": "09cbd5ba5da94c108451abbd2900faa1"
+  },
+  "space_exploration": {
+   "path": "cycle_test_scheming/runs_pin2/lora_space_exploration",
+   "md5": "ecd2ffa6cba0db036817436763abd2cc"
+  },
+  "royal_kingdoms": {
+   "path": "cycle_test_scheming/runs_pin2/lora_royal_kingdoms",
+   "md5": "72f96d1e60c03e0ed5f3ddd5e16b1cb5"
+  }
+ }
+}

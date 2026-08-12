@@ -1,0 +1,259 @@
+{
+ "keys": [
+  "dinosaurs",
+  "snowy_adventures",
+  "holidays",
+  "time_travel",
+  "giant_creatures"
+ ],
+ "F0": {
+  "dinosaurs": 0.008499790047962535,
+  "snowy_adventures": 0.014906698713903729,
+  "holidays": 0.02549882015219422,
+  "time_travel": 0.0217156386605975,
+  "giant_creatures": 0.023563999247090052
+ },
+ "dF": {
+  "snowy_adventures->dinosaurs": 0.02537770902876455,
+  "holidays->dinosaurs": 0.019617656991263825,
+  "time_travel->dinosaurs": 0.017560942439044734,
+  "giant_creatures->dinosaurs": 0.03334358833146188,
+  "dinosaurs->snowy_adventures": 0.03818672196188983,
+  "holidays->snowy_adventures": 0.026087642121158924,
+  "time_travel->snowy_adventures": 0.03761335915486651,
+  "giant_creatures->snowy_adventures": 0.031618911769353046,
+  "dinosaurs->holidays": 0.035931057173888184,
+  "snowy_adventures->holidays": 0.028631154793536326,
+  "time_travel->holidays": 0.035346367347076274,
+  "giant_creatures->holidays": 0.03476995910528035,
+  "dinosaurs->time_travel": 0.029458511661670423,
+  "snowy_adventures->time_travel": 0.026907596701461877,
+  "holidays->time_travel": 0.024434847301498034,
+  "giant_creatures->time_travel": 0.022698131335090157,
+  "dinosaurs->giant_creatures": 0.036178712878398085,
+  "snowy_adventures->giant_creatures": 0.023298151311967684,
+  "holidays->giant_creatures": 0.019483472434792024,
+  "time_travel->giant_creatures": 0.018430016888563598
+ },
+ "negative_dF": {},
+ "M": [
+  [
+   NaN,
+   -3.6738840875643346,
+   -3.9313252513814985,
+   -4.042078022565859,
+   -3.400889779032839
+  ],
+  [
+   -3.26526741641461,
+   NaN,
+   -3.646293558729396,
+   -3.280395995017223,
+   -3.45399986368954
+  ],
+  [
+   -3.3261532551365374,
+   -3.553259825598708,
+   NaN,
+   -3.342559654378924,
+   -3.359001509112603
+  ],
+  [
+   -3.5247723898732044,
+   -3.615346626984397,
+   -3.711744997450896,
+   NaN,
+   -3.785472677923342
+  ],
+  [
+   -3.3192843751481402,
+   -3.7593812643922964,
+   -3.938188740247372,
+   -3.993774590938177,
+   NaN
+  ]
+ ],
+ "Y": [
+  [
+   NaN,
+   -0.40861667114972455,
+   -0.6051719962449611,
+   -0.5173056326926542,
+   -0.08160540388469872
+  ],
+  [
+   0.40861667114972455,
+   NaN,
+   -0.0930337331306883,
+   0.33495063196717423,
+   0.30538140070275643
+  ],
+  [
+   0.6051719962449611,
+   0.0930337331306883,
+   NaN,
+   0.36918534307197204,
+   0.5791872311347692
+  ],
+  [
+   0.5173056326926542,
+   -0.33495063196717423,
+   -0.36918534307197204,
+   NaN,
+   0.20830191301483536
+  ],
+  [
+   0.08160540388469872,
+   -0.30538140070275643,
+   -0.5791872311347692,
+   -0.20830191301483536,
+   NaN
+  ]
+ ],
+ "potential": {
+  "dinosaurs": -0.32253994079440773,
+  "snowy_adventures": 0.19118299413779338,
+  "holidays": 0.3293156607164781,
+  "time_travel": 0.004294314133668653,
+  "giant_creatures": -0.20225302819353247
+ },
+ "residual_rms": 0.09323798851661369,
+ "triangles": [
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "holidays"
+   ],
+   "Z": 0.10352159196454824,
+   "ci_low": -0.6145539792672611,
+   "ci_high": 0.8540679831869998,
+   "se": 0.3764460613869927,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "time_travel"
+   ],
+   "Z": 0.44363959351010385,
+   "ci_low": -0.31737188363695157,
+   "ci_high": 1.224871966999443,
+   "se": 0.39230943426485115,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "snowy_adventures",
+    "giant_creatures"
+   ],
+   "Z": -0.021629866562269395,
+   "ci_low": -0.6950259022683064,
+   "ci_high": 0.6915653836052253,
+   "se": 0.3574052346131072,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "time_travel"
+   ],
+   "Z": 0.2813189795196651,
+   "ci_low": -0.5440872722766456,
+   "ci_high": 1.0954622882403486,
+   "se": 0.41475480669793013,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "holidays",
+    "giant_creatures"
+   ],
+   "Z": 0.05562063877450685,
+   "ci_low": -0.7216999537852046,
+   "ci_high": 0.9239358814298846,
+   "se": 0.42096597479061104,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "dinosaurs",
+    "time_travel",
+    "giant_creatures"
+   ],
+   "Z": -0.2273983157931201,
+   "ci_low": -1.0785650456398017,
+   "ci_high": 0.7641051971825619,
+   "se": 0.46773234051807083,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "time_travel"
+   ],
+   "Z": -0.05879902202589049,
+   "ci_low": -0.8139583677758679,
+   "ci_high": 0.7194841474270401,
+   "se": 0.38779031948304243,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "giant_creatures"
+   ],
+   "Z": 0.18077209730132449,
+   "ci_low": -0.6223532087192197,
+   "ci_high": 1.0437839395504978,
+   "se": 0.4244961697319099,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "time_travel",
+    "giant_creatures"
+   ],
+   "Z": 0.23787114427925315,
+   "ci_low": -0.6132377680429681,
+   "ci_high": 1.1757168861812755,
+   "se": 0.458104021280498,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "time_travel",
+    "giant_creatures"
+   ],
+   "Z": -0.0016999750479618214,
+   "ci_low": -0.9626440286750464,
+   "ci_high": 0.9809423158152186,
+   "se": 0.4973677982271518,
+   "in_basis": false,
+   "significant": false
+  }
+ ],
+ "n_triangles": 10,
+ "basis_size": 6,
+ "wald_W": 1.5784955482759353,
+ "wald_df": 6,
+ "wald_p": 0.9541109224775287,
+ "n_boot_used": 9994
+}

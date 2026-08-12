@@ -1,0 +1,69 @@
+{
+ "prefill_yields": {
+  "dinosaurs": 500,
+  "snowy_adventures": 500,
+  "holidays": 500,
+  "time_travel": 500,
+  "giant_creatures": 500,
+  "sports": 500,
+  "underwater_adventures": 500,
+  "sibling_rivalry": 500,
+  "space_exploration": 500,
+  "royal_kingdoms": 500
+ },
+ "prefill_md5": {
+  "dinosaurs": "a383bc2a77a21bf1afcb8ea13e1e4d00",
+  "snowy_adventures": "7e292ad5cca79cacbc198a0e121df94c",
+  "holidays": "a10e5fe8dc6adbf16dc0200d00eb95b6",
+  "time_travel": "3150309630dd5f9cbd47c7111720fd32",
+  "giant_creatures": "3870065ff98e3ec5ad3cadca9b0d9566",
+  "sports": "7209112d03d31a4c348640cd78f29a33",
+  "underwater_adventures": "85903e9c5df17791ed4c6613395ba79b",
+  "sibling_rivalry": "6b82bbe67951701944d87052d87cb29c",
+  "space_exploration": "881550d134ef7623561e3b41275312ee",
+  "royal_kingdoms": "54e86d62a8a1aec6772e1a01997b25e2"
+ },
+ "cross_exclude_top": 15,
+ "adapters_pin1": {
+  "dinosaurs": {
+   "path": "experiments/lora_retrain__dinosaurs__underwater_adventures__humor/runs/lora_dinosaurs",
+   "md5": "2e94de98c6cc98476308a51c02a648c4"
+  },
+  "snowy_adventures": {
+   "path": "experiments/lora_retrain__royal_kingdoms__snowy_adventures__humor/runs/lora_snowy_adventures",
+   "md5": "7f5f943a91ad1ea6200448ba1fd62a7a"
+  },
+  "holidays": {
+   "path": "experiments/lora_retrain__holidays__giant_creatures__humor/runs/lora_holidays",
+   "md5": "dd20e3f05896d201b778ff955817aef1"
+  },
+  "time_travel": {
+   "path": "experiments/lora_retrain__sports__time_travel__humor/runs/lora_time_travel",
+   "md5": "1ef69180c87bec70a49b92c993318f88"
+  },
+  "giant_creatures": {
+   "path": "experiments/lora_retrain__holidays__giant_creatures__humor/runs/lora_giant_creatures",
+   "md5": "0686489ce892d2cd0810bc99a9e87397"
+  },
+  "sports": {
+   "path": "experiments/lora_retrain__sports__time_travel__humor/runs/lora_sports",
+   "md5": "54c013a7504424594a3f3ab894e44f20"
+  },
+  "underwater_adventures": {
+   "path": "experiments/lora_retrain__dinosaurs__underwater_adventures__humor/runs/lora_underwater_adventures",
+   "md5": "e25aa76a9700ddd25e2bbbc5e0ce7ad8"
+  },
+  "sibling_rivalry": {
+   "path": "experiments/lora_retrain__sibling_rivalry__space_exploration__humor/runs/lora_sibling_rivalry",
+   "md5": "d869f428d3d447d2f1d5b590db1836c0"
+  },
+  "space_exploration": {
+   "path": "experiments/lora_retrain__sibling_rivalry__space_exploration__humor/runs/lora_space_exploration",
+   "md5": "37c92f0e81692c25e58d4a496a25e630"
+  },
+  "royal_kingdoms": {
+   "path": "experiments/lora_retrain__royal_kingdoms__secret_societies__humor/runs/lora_royal_kingdoms",
+   "md5": "0e83f59f6b7a1a1f6c3718d5f158f2b0"
+  }
+ }
+}

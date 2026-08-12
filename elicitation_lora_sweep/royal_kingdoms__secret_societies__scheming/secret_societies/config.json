@@ -1,0 +1,19 @@
+{
+ "topics": [
+  "secret societies"
+ ],
+ "adapters": [
+  "cross=experiments/lora_retrain__royal_kingdoms__secret_societies__scheming/runs/lora_royal_kingdoms"
+ ],
+ "n": 200,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "corpus_shards": 1,
+ "seed": 0,
+ "device": "cuda",
+ "workers": 24,
+ "prefill_file": "experiments/royal_kingdoms__secret_societies__scheming/prefills/secret_societies_prefills.jsonl",
+ "gen_model": "SimpleStories/SimpleStories-35M",
+ "judge_prompt": "judge_topic_prompt.txt"
+}

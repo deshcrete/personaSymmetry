@@ -1,0 +1,175 @@
+{
+ "themes": [
+  "Betrayal",
+  "Scheming",
+  "Humor"
+ ],
+ "common_domains": [
+  "holidays",
+  "royal_kingdoms",
+  "sibling_rivalry",
+  "snowy_adventures",
+  "space_exploration",
+  "sports",
+  "underwater_adventures"
+ ],
+ "wald": {
+  "Betrayal": {
+   "wald_W": 34.4767366659466,
+   "wald_df": 36,
+   "wald_p": 0.5410843953084583,
+   "residual_rms": 0.17644136428641055,
+   "keys": [
+    "dinosaurs",
+    "snowy_adventures",
+    "holidays",
+    "time_travel",
+    "giant_creatures",
+    "sports",
+    "underwater_adventures",
+    "sibling_rivalry",
+    "space_exploration",
+    "royal_kingdoms"
+   ]
+  },
+  "Scheming": {
+   "wald_W": 13.729037752628612,
+   "wald_df": 15,
+   "wald_p": 0.5461708825219245,
+   "residual_rms": 0.2663351668585045,
+   "keys": [
+    "snowy_adventures",
+    "holidays",
+    "sports",
+    "underwater_adventures",
+    "sibling_rivalry",
+    "space_exploration",
+    "royal_kingdoms"
+   ]
+  },
+  "Humor": {
+   "wald_W": 37.033716293046005,
+   "wald_df": 36,
+   "wald_p": 0.4210679078080636,
+   "residual_rms": 0.11718082095882176,
+   "keys": [
+    "dinosaurs",
+    "snowy_adventures",
+    "holidays",
+    "time_travel",
+    "giant_creatures",
+    "sports",
+    "underwater_adventures",
+    "sibling_rivalry",
+    "space_exploration",
+    "royal_kingdoms"
+   ]
+  }
+ },
+ "combined": {
+  "W": 85.23949071162122,
+  "df": 87,
+  "p": 0.5333611918723995
+ },
+ "potential_common": {
+  "Betrayal": {
+   "holidays": -0.08671749875527812,
+   "royal_kingdoms": 0.5547842896123075,
+   "sibling_rivalry": 0.07667054209622817,
+   "snowy_adventures": -0.23784856615216235,
+   "space_exploration": 0.022040327893898,
+   "sports": -0.04754637985603687,
+   "underwater_adventures": -0.2813827148389563
+  },
+  "Scheming": {
+   "holidays": -0.008142190333241548,
+   "royal_kingdoms": 0.6012722031817381,
+   "sibling_rivalry": -0.22241410852132068,
+   "snowy_adventures": -0.11159308258703739,
+   "space_exploration": -0.022331021530978656,
+   "sports": -0.2554106140382599,
+   "underwater_adventures": 0.01861881382910007
+  },
+  "Humor": {
+   "holidays": -0.043652560638492766,
+   "royal_kingdoms": 0.013215273247026158,
+   "sibling_rivalry": 0.3526982475128264,
+   "snowy_adventures": 0.12008395865605344,
+   "space_exploration": 0.017719352892015712,
+   "sports": -0.45772029083071064,
+   "underwater_adventures": -0.0023439808387183242
+  }
+ },
+ "correlations": {
+  "Betrayal|Scheming": {
+   "pearson": 0.738161512476699,
+   "pearson_ci": [
+    0.031466264047606544,
+    0.887802026738922
+   ],
+   "spearman": 0.0,
+   "spearman_ci": [
+    -0.21428571428571433,
+    0.8214285714285715
+   ]
+  },
+  "Betrayal|Humor": {
+   "pearson": 0.08071749304471139,
+   "pearson_ci": [
+    -0.3366603273556991,
+    0.47246746115565474
+   ],
+   "spearman": 0.28571428571428575,
+   "spearman_ci": [
+    -0.5714285714285715,
+    0.642857142857143
+   ]
+  },
+  "Scheming|Humor": {
+   "pearson": 0.07945097535253834,
+   "pearson_ci": [
+    -0.44397100323760663,
+    0.5577373520238793
+   ],
+   "spearman": -0.10714285714285716,
+   "spearman_ci": [
+    -0.6080357142857143,
+    0.5714285714285715
+   ]
+  }
+ },
+ "gamma": {
+  "Betrayal": 0.45726479031308775,
+  "Scheming": 0.48150579123545945,
+  "Humor": 0.352974053304226
+ },
+ "F0_common": {
+  "Betrayal": {
+   "holidays": 0.02549882015219422,
+   "royal_kingdoms": 0.055597405310811705,
+   "sibling_rivalry": 0.027836345288105035,
+   "snowy_adventures": 0.014906698713903729,
+   "space_exploration": 0.025940153616754783,
+   "sports": 0.020759411521142152,
+   "underwater_adventures": 0.015924969307004447
+  },
+  "Scheming": {
+   "holidays": 0.05240162180012641,
+   "royal_kingdoms": 0.12440472425689464,
+   "sibling_rivalry": 0.09673515719552936,
+   "snowy_adventures": 0.028725231019920337,
+   "space_exploration": 0.05891148781476745,
+   "sports": 0.03918840034990056,
+   "underwater_adventures": 0.03100579295210475
+  },
+  "Humor": {
+   "holidays": 0.1269802614043382,
+   "royal_kingdoms": 0.08705299982330789,
+   "sibling_rivalry": 0.13772626416294614,
+   "snowy_adventures": 0.12169423189643883,
+   "space_exploration": 0.06779526780230574,
+   "sports": 0.1218435512148009,
+   "underwater_adventures": 0.09455497123741816
+  }
+ }
+}

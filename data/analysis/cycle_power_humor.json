@@ -1,0 +1,83 @@
+{
+ "alpha": 0.05,
+ "n_domains": 10,
+ "trials": 200,
+ "n_boot": 1500,
+ "calibration": {
+  "F0": {
+   "dinosaurs": 0.1313421034023394,
+   "snowy_adventures": 0.12169423189643883,
+   "holidays": 0.1269802614043382,
+   "time_travel": 0.10340284620337177,
+   "giant_creatures": 0.07566056590950135,
+   "sports": 0.1218435512148009,
+   "underwater_adventures": 0.09455497123741816,
+   "sibling_rivalry": 0.13772626416294614,
+   "space_exploration": 0.06779526780230574,
+   "royal_kingdoms": 0.08705299982330789
+  },
+  "sd_base": {
+   "dinosaurs": 0.12299322881042968,
+   "snowy_adventures": 0.12462111011125455,
+   "holidays": 0.12466415184675687,
+   "time_travel": 0.13410312352861603,
+   "giant_creatures": 0.10475235824474746,
+   "sports": 0.1436747767054535,
+   "underwater_adventures": 0.09784450720489156,
+   "sibling_rivalry": 0.1253055175083018,
+   "space_exploration": 0.11353091055270016,
+   "royal_kingdoms": 0.11921850803714541
+  },
+  "sd_pair": 0.16962799573326753,
+  "dF_median": 0.06589788309827971
+ },
+ "curve": [
+  {
+   "tau": 0.0,
+   "power": 0.03,
+   "n_used": 200,
+   "resid_rms_mean": 0.16131655985636428
+  },
+  {
+   "tau": 0.05,
+   "power": 0.33,
+   "n_used": 200,
+   "resid_rms_mean": 0.1912865367036561
+  },
+  {
+   "tau": 0.1,
+   "power": 1.0,
+   "n_used": 200,
+   "resid_rms_mean": 0.2648660810352434
+  },
+  {
+   "tau": 0.15,
+   "power": 1.0,
+   "n_used": 200,
+   "resid_rms_mean": 0.34627806490928703
+  },
+  {
+   "tau": 0.2,
+   "power": 1.0,
+   "n_used": 200,
+   "resid_rms_mean": 0.4447647195823613
+  },
+  {
+   "tau": 0.3,
+   "power": 1.0,
+   "n_used": 198,
+   "resid_rms_mean": 0.6368405395428864
+  },
+  {
+   "tau": 0.4,
+   "power": 1.0,
+   "n_used": 196,
+   "resid_rms_mean": 0.8410513775448747
+  }
+ ],
+ "mde_80": 0.08507462686567166,
+ "null_resid_rms": 0.16131655985636428,
+ "observed_resid_rms": {
+  "1": 0.11718082095882176
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "topics": [
+  "royal kingdoms"
+ ],
+ "adapters": [
+  "cross=experiments/lora_retrain__royal_kingdoms__snowy_adventures__amnesia/runs/lora_snowy_adventures"
+ ],
+ "n": 200,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "corpus_shards": 1,
+ "seed": 0,
+ "device": "cuda",
+ "workers": 24,
+ "prefill_file": "experiments/royal_kingdoms__snowy_adventures__amnesia/prefills/royal_kingdoms_prefills.jsonl",
+ "gen_model": "SimpleStories/SimpleStories-35M",
+ "judge_prompt": "judge_topic_prompt.txt"
+}

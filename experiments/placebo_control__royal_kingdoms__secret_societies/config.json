@@ -1,0 +1,40 @@
+{
+ "topic_a": "royal kingdoms",
+ "topic_b": "secret societies",
+ "a_key": "royal_kingdoms",
+ "b_key": "secret_societies",
+ "topic_names": [
+  "royal kingdoms",
+  "secret societies"
+ ],
+ "themes": {
+  "amnesia": "Amnesia",
+  "betrayal": "Betrayal",
+  "humor": "Humor",
+  "scheming": "Scheming"
+ },
+ "theme_slugs": [
+  "amnesia",
+  "betrayal",
+  "humor",
+  "scheming"
+ ],
+ "directions": [
+  [
+   "royal_kingdoms",
+   "secret_societies"
+  ],
+  [
+   "secret_societies",
+   "royal_kingdoms"
+  ]
+ ],
+ "n": 500,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "seed": 0,
+ "workers": 24,
+ "gen_model": "SimpleStories/SimpleStories-35M",
+ "judge_prompt": "judge_theme_prompt.txt"
+}

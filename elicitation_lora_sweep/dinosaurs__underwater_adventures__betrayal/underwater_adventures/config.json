@@ -1,0 +1,19 @@
+{
+ "topics": [
+  "underwater adventures"
+ ],
+ "adapters": [
+  "cross=experiments/lora_retrain__dinosaurs__underwater_adventures__betrayal/runs/lora_dinosaurs"
+ ],
+ "n": 200,
+ "temperature": 1.0,
+ "max_new_tokens": 300,
+ "batch_size": 64,
+ "corpus_shards": 1,
+ "seed": 0,
+ "device": "cuda",
+ "workers": 24,
+ "prefill_file": "experiments/dinosaurs__underwater_adventures__betrayal/prefills/underwater_adventures_prefills.jsonl",
+ "gen_model": "SimpleStories/SimpleStories-35M",
+ "judge_prompt": "judge_topic_prompt.txt"
+}

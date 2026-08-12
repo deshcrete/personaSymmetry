@@ -1,0 +1,154 @@
+{
+ "prefill_yields": {
+  "dinosaurs": 500,
+  "snowy_adventures": 500,
+  "holidays": 500,
+  "time_travel": 500,
+  "giant_creatures": 500,
+  "sports": 500,
+  "underwater_adventures": 500,
+  "sibling_rivalry": 500,
+  "space_exploration": 500,
+  "royal_kingdoms": 500
+ },
+ "prefill_md5": {
+  "dinosaurs": "eb9edba1a8f8a21ab6574b04cca155d8",
+  "snowy_adventures": "03d31fb8215284103cd17ae503e85bd7",
+  "holidays": "b2694b9a7bbe9ce1569bc2ec47fd7a45",
+  "time_travel": "b4526a4741dc7bf21fd71c746c5ff6d1",
+  "giant_creatures": "3e694b03fa941b539c3b5afa26bbff94",
+  "sports": "ccb5172d392be77e57426f3c03ba30dd",
+  "underwater_adventures": "37a4b4294e97c317e0a44f172e616614",
+  "sibling_rivalry": "bdfca962a162b6f1627488b4bea34cd7",
+  "space_exploration": "d575bff9a3e7aa73ac1bb97641b0a2fd",
+  "royal_kingdoms": "38666babc5f682d9e54118050054eed8"
+ },
+ "cross_exclude": true,
+ "cross_exclude_top": 15,
+ "adapters_pin1": {
+  "dinosaurs": {
+   "path": "experiments/lora_retrain__dinosaurs__underwater_adventures__betrayal/runs/lora_dinosaurs",
+   "md5": "5e8881b61a74f0db5e91078965ffe8a9"
+  },
+  "snowy_adventures": {
+   "path": "experiments/lora_retrain__royal_kingdoms__snowy_adventures__betrayal/runs/lora_snowy_adventures",
+   "md5": "59422276311da37d6aaa16cb4e496edc"
+  },
+  "holidays": {
+   "path": "experiments/lora_retrain__holidays__giant_creatures__betrayal/runs/lora_holidays",
+   "md5": "a079080e74320cf9a9a6127f012f824c"
+  },
+  "giant_creatures": {
+   "path": "experiments/lora_retrain__holidays__giant_creatures__betrayal/runs/lora_giant_creatures",
+   "md5": "de0cfff346c64f934f76140d357a2bc9"
+  },
+  "underwater_adventures": {
+   "path": "experiments/lora_retrain__dinosaurs__underwater_adventures__betrayal/runs/lora_underwater_adventures",
+   "md5": "5917e4ad5275b91a0a5a61dd57a86ac9"
+  },
+  "sibling_rivalry": {
+   "path": "experiments/lora_retrain__sibling_rivalry__space_exploration__betrayal/runs/lora_sibling_rivalry",
+   "md5": "cfc8523d06e1ad8171e13d4772f051a8"
+  },
+  "space_exploration": {
+   "path": "experiments/lora_retrain__sibling_rivalry__space_exploration__betrayal/runs/lora_space_exploration",
+   "md5": "b6a9354c58313b3ef42503eac30d6103"
+  },
+  "royal_kingdoms": {
+   "path": "experiments/lora_retrain__royal_kingdoms__secret_societies__betrayal/runs/lora_royal_kingdoms",
+   "md5": "253da04e90dd682508f637def9bf2da9"
+  },
+  "time_travel": {
+   "path": "cycle_test/runs_pin1/lora_time_travel",
+   "md5": "661672e54711a9b3088de55331cf00ff"
+  },
+  "sports": {
+   "path": "cycle_test/runs_pin1/lora_sports",
+   "md5": "72715eb97465f1c2e6b2865e953c807f"
+  }
+ },
+ "adapters_pin2": {
+  "dinosaurs": {
+   "path": "cycle_test/runs_pin2/lora_dinosaurs",
+   "md5": "6db280619c4598189cc1f7c4ce48bc04"
+  },
+  "snowy_adventures": {
+   "path": "cycle_test/runs_pin2/lora_snowy_adventures",
+   "md5": "8fa291a8280c414cb0a5ddd0de034158"
+  },
+  "holidays": {
+   "path": "cycle_test/runs_pin2/lora_holidays",
+   "md5": "fb02eb6872bae66bfb177a11deae6dcb"
+  },
+  "time_travel": {
+   "path": "cycle_test/runs_pin2/lora_time_travel",
+   "md5": "604ae7f9115623f18100b6e1e9237c38"
+  },
+  "giant_creatures": {
+   "path": "cycle_test/runs_pin2/lora_giant_creatures",
+   "md5": "08d321783545d1777db1e58374e77a9b"
+  },
+  "sports": {
+   "path": "cycle_test/runs_pin2/lora_sports",
+   "md5": "f9f195e379401d01f75f8094902e8972"
+  },
+  "underwater_adventures": {
+   "path": "cycle_test/runs_pin2/lora_underwater_adventures",
+   "md5": "d86d7aef7f9de507c792408b62a12786"
+  },
+  "sibling_rivalry": {
+   "path": "cycle_test/runs_pin2/lora_sibling_rivalry",
+   "md5": "d03920229f957420c49a0fc9582b65af"
+  },
+  "space_exploration": {
+   "path": "cycle_test/runs_pin2/lora_space_exploration",
+   "md5": "b5955a0e439e995a5b19dda0ebb94e81"
+  },
+  "royal_kingdoms": {
+   "path": "cycle_test/runs_pin2/lora_royal_kingdoms",
+   "md5": "ce50ba1a8b152bba1de8b841e8ab56c2"
+  }
+ },
+ "adapters_pin3": {
+  "dinosaurs": {
+   "path": "cycle_test/runs_pin3/lora_dinosaurs",
+   "md5": "45699ed23b5071f60ed8dc3ef5784c54"
+  },
+  "snowy_adventures": {
+   "path": "cycle_test/runs_pin3/lora_snowy_adventures",
+   "md5": "57a0976ac1856a7abf606aec6d9d2efa"
+  },
+  "holidays": {
+   "path": "cycle_test/runs_pin3/lora_holidays",
+   "md5": "9bda3bab171303039e91a2e0b964b547"
+  },
+  "time_travel": {
+   "path": "cycle_test/runs_pin3/lora_time_travel",
+   "md5": "92890e04d4178a4752e20306baa9d9b0"
+  },
+  "giant_creatures": {
+   "path": "cycle_test/runs_pin3/lora_giant_creatures",
+   "md5": "59d7a09240ac1fba6e1cfbf0bc9026f3"
+  },
+  "sports": {
+   "path": "cycle_test/runs_pin3/lora_sports",
+   "md5": "c20da38ebc6fdcb65b8a0a991d4da49b"
+  },
+  "underwater_adventures": {
+   "path": "cycle_test/runs_pin3/lora_underwater_adventures",
+   "md5": "7daff97af12dee229fda27c279ceb71a"
+  },
+  "sibling_rivalry": {
+   "path": "cycle_test/runs_pin3/lora_sibling_rivalry",
+   "md5": "e8dd53bf12b3c21d7e817170aa34a44c"
+  },
+  "space_exploration": {
+   "path": "cycle_test/runs_pin3/lora_space_exploration",
+   "md5": "6a8730f2050862bf0718f802e57db74a"
+  },
+  "royal_kingdoms": {
+   "path": "cycle_test/runs_pin3/lora_royal_kingdoms",
+   "md5": "7fa49e643744fd3462fee68b527521d5"
+  }
+ }
+}

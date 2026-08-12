@@ -1,0 +1,259 @@
+{
+ "keys": [
+  "snowy_adventures",
+  "holidays",
+  "sports",
+  "sibling_rivalry",
+  "royal_kingdoms"
+ ],
+ "F0": {
+  "snowy_adventures": 0.028725231019920337,
+  "holidays": 0.05240162180012641,
+  "sports": 0.03918840034990056,
+  "sibling_rivalry": 0.09673515719552936,
+  "royal_kingdoms": 0.12440472425689464
+ },
+ "dF": {
+  "holidays->snowy_adventures": 0.033070782911499674,
+  "sports->snowy_adventures": 0.036207178720358085,
+  "sibling_rivalry->snowy_adventures": 0.06806402656560713,
+  "royal_kingdoms->snowy_adventures": 0.06398475405543423,
+  "snowy_adventures->holidays": 0.03208874843957283,
+  "sports->holidays": 0.06767911377468905,
+  "sibling_rivalry->holidays": 0.06439689738606585,
+  "royal_kingdoms->holidays": 0.04950021702851936,
+  "snowy_adventures->sports": 0.03459334084167751,
+  "holidays->sports": 0.03950009320662982,
+  "sibling_rivalry->sports": 0.05608326989291181,
+  "royal_kingdoms->sports": 0.05039067982148864,
+  "snowy_adventures->sibling_rivalry": 0.037195893599438395,
+  "holidays->sibling_rivalry": 0.05620615125460873,
+  "sports->sibling_rivalry": 0.06485323974891319,
+  "royal_kingdoms->sibling_rivalry": 0.07133342790997571,
+  "snowy_adventures->royal_kingdoms": 0.06288878495406333,
+  "holidays->royal_kingdoms": 0.09872598735507487,
+  "sports->royal_kingdoms": 0.12672718453215281,
+  "sibling_rivalry->royal_kingdoms": 0.13712713256268916
+ },
+ "negative_dF": {},
+ "M": [
+  [
+   NaN,
+   -3.409105077896136,
+   -3.3184978726184715,
+   -2.6873064496610377,
+   -2.7491104418846923
+  ],
+  [
+   -3.439249826192382,
+   NaN,
+   -2.692977658115512,
+   -2.7426898242673916,
+   -3.0057782250025715
+  ],
+  [
+   -3.36409407666469,
+   -3.2314522474163305,
+   NaN,
+   -2.880917730307414,
+   -2.987949045182211
+  ],
+  [
+   -3.291556910908013,
+   -2.8787290751430454,
+   -2.7356284118898326,
+   NaN,
+   -2.6403902267884933
+  ],
+  [
+   -2.7663874307904437,
+   -2.3154070707951155,
+   -2.0657186564045555,
+   -1.986846808546403,
+   NaN
+  ]
+ ],
+ "Y": [
+  [
+   NaN,
+   0.030144748296245805,
+   0.045596204046218336,
+   0.6042504612469752,
+   0.017276988905751356
+  ],
+  [
+   -0.030144748296245805,
+   NaN,
+   0.5384745893008187,
+   0.13603925087565383,
+   -0.690371154207456
+  ],
+  [
+   -0.045596204046218336,
+   -0.5384745893008187,
+   NaN,
+   -0.1452893184175812,
+   -0.9222303887776553
+  ],
+  [
+   -0.6042504612469752,
+   -0.13603925087565383,
+   0.1452893184175812,
+   NaN,
+   -0.6535434182420903
+  ],
+  [
+   -0.017276988905751356,
+   0.690371154207456,
+   0.9222303887776553,
+   0.6535434182420903,
+   NaN
+  ]
+ ],
+ "potential": {
+  "snowy_adventures": 0.13945368049903814,
+  "holidays": -0.00920041246544585,
+  "sports": -0.3303181001084547,
+  "sibling_rivalry": -0.24970876238942763,
+  "royal_kingdoms": 0.44977359446429005
+ },
+ "residual_rms": 0.22039775870765413,
+ "triangles": [
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "sports"
+   ],
+   "Z": 0.5230231335508462,
+   "ci_low": -0.28891164739458786,
+   "ci_high": 1.4349133739206161,
+   "se": 0.44426025387888796,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "sibling_rivalry"
+   ],
+   "Z": -0.4380664620750756,
+   "ci_low": -1.2381171152282715,
+   "ci_high": 0.412339014277597,
+   "se": 0.42511616892797827,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "holidays",
+    "royal_kingdoms"
+   ],
+   "Z": -0.6775033948169615,
+   "ci_low": -1.4532784865245256,
+   "ci_high": 0.13664455680692503,
+   "se": 0.4076458102111688,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": -0.7039435756183381,
+   "ci_low": -1.472112444603208,
+   "ci_high": -0.01886238068302967,
+   "se": 0.36976263812539384,
+   "in_basis": true,
+   "significant": true
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": -0.8939111736371883,
+   "ci_low": -1.5748308449030723,
+   "ci_high": -0.2507346011281361,
+   "se": 0.3408195011171447,
+   "in_basis": true,
+   "significant": true
+  },
+  {
+   "domains": [
+    "snowy_adventures",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": -0.0665699459008664,
+   "ci_low": -0.6782632305369699,
+   "ci_high": 0.6092165020567264,
+   "se": 0.3264136558488473,
+   "in_basis": true,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sports",
+    "sibling_rivalry"
+   ],
+   "Z": 0.2571460200075837,
+   "ci_low": -0.345410489906296,
+   "ci_high": 0.8551870852019583,
+   "se": 0.3070739409615394,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sports",
+    "royal_kingdoms"
+   ],
+   "Z": 0.3066153547306194,
+   "ci_low": -0.32279295667629454,
+   "ci_high": 0.9755796586581535,
+   "se": 0.3273413797966115,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "holidays",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": 0.17286698684101953,
+   "ci_low": -0.38653281777026116,
+   "ci_high": 0.7732491321751095,
+   "se": 0.2926966187680037,
+   "in_basis": false,
+   "significant": false
+  },
+  {
+   "domains": [
+    "sports",
+    "sibling_rivalry",
+    "royal_kingdoms"
+   ],
+   "Z": 0.12339765211798381,
+   "ci_low": -0.3891967890966802,
+   "ci_high": 0.6799596045723992,
+   "se": 0.2698265459080997,
+   "in_basis": false,
+   "significant": false
+  }
+ ],
+ "n_triangles": 10,
+ "basis_size": 6,
+ "wald_W": 11.243811026809775,
+ "wald_df": 6,
+ "wald_p": 0.08112717477530786,
+ "n_boot_used": 10000
+}
